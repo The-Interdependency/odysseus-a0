@@ -63,6 +63,7 @@ from . import (
     module_build_runner,
     boundaries_runner,
     capabilities_runner,
+    msdmd_refactor,
 )
 
 __all__ = [
@@ -70,6 +71,7 @@ __all__ = [
     "module_build_runner",
     "boundaries_runner",
     "capabilities_runner",
+    "msdmd_refactor",
 ]
 # === RATIOS ===
 # id: loc_comments
