@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1679:282
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 43:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 656:70
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: model_routes
+#   module_name: model_routes
+#   module_kind: route
+#   summary: Routes for model and provider management.
+#   owner: hmmm
+#   public_surface: setup_model_routes
+#   internal_surface: _speech_settings_using_endpoint, _clear_speech_settings_for_endpoint, _endpoint_settings_using_endpoint, _clear_endpoint_settings_for_endpoint, _clear_user_pref_endpoint_refs, _docker_host_gateway_reachable, _container_loopback_reachable, _rewrite_loopback_for_docker, _match_provider_curated, _curate_models, _truthy, _normalize_endpoint_kind, _normalize_refresh_mode, _endpoint_kind, _endpoint_refresh_mode, _endpoint_refresh_interval, _endpoint_refresh_timeout, _manual_refresh_timeout, _parse_model_list, _parse_positive_int, _explicit_model_list_timeout, _cached_model_ids, _hidden_model_ids, _is_ollama_base, _is_chat_model, _probe_single_model, _classify_endpoint, _effective_endpoint_kind, _probe_endpoint, _ping_endpoint, _model_endpoint_error_message, _normalize_model_ids, _merge_model_ids, _visible_models, _api_key_fingerprint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: model_routes_boundaries
+#   summary: Routes for model and provider management.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: model_routes
+#   summary: Routes for model and provider management.
+#   exposes: setup_model_routes
+# === END CAPABILITIES ===
 # routes/model_routes.py
 """Routes for model and provider management."""
 import os
@@ -2118,3 +2166,19 @@ def setup_model_routes(model_discovery):
         return {"ok": True, "disabled": body.disabled}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1679:282
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 43:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 656:70
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

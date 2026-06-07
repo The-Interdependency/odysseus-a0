@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 219:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 122:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: upload_routes
+#   module_name: upload_routes
+#   module_kind: route
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: setup_upload_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: upload_routes_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: upload_routes
+#   summary: hmmm
+#   exposes: setup_upload_routes
+# === END CAPABILITIES ===
 # routes/upload_routes.py
 import os
 import time
@@ -270,3 +318,19 @@ def setup_upload_routes(upload_handler):
             upload_handler.cleanup_rate_limits()
     
     return router, periodic_rate_limit_cleanup
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 219:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 122:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

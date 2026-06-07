@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 179:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 66:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: vault_routes
+#   module_name: vault_routes
+#   module_kind: route
+#   summary: vault_routes.py
+#   owner: hmmm
+#   public_surface: VaultConfig, VaultUnlockRequest, VaultLoginRequest, setup_vault_routes
+#   internal_surface: _find_bw, _load_config, _save_config, _run_bw, _check_bw_installed
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: vault_routes_boundaries
+#   summary: vault_routes.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: vault_routes
+#   summary: vault_routes.py
+#   exposes: VaultConfig, VaultUnlockRequest, VaultLoginRequest, setup_vault_routes
+# === END CAPABILITIES ===
 """
 vault_routes.py
 
@@ -239,3 +287,19 @@ async def _check_bw_installed() -> bool:
         return proc.returncode == 0
     except Exception:
         return False
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 179:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 66:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 479:111
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 18:9
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 236:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: auth_routes
+#   module_name: auth_routes
+#   module_kind: route
+#   summary: Authentication routes — login, logout, signup, status, user management.
+#   owner: hmmm
+#   public_surface: LoginRequest, SetupRequest, SignupRequest, ChangePasswordRequest, CreateUserRequest, DeleteUserRequest, RenameUserRequest, SetOpenRegistrationRequest, setup_auth_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: auth_routes_boundaries
+#   summary: Authentication routes — login, logout, signup, status, user management.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: auth_routes
+#   summary: Authentication routes — login, logout, signup, status, user management.
+#   exposes: LoginRequest, SetupRequest, SignupRequest, ChangePasswordRequest, CreateUserRequest, DeleteUserRequest, RenameUserRequest, SetOpenRegistrationRequest, setup_auth_routes
+# === END CAPABILITIES ===
 """Authentication routes — login, logout, signup, status, user management."""
 
 from fastapi import APIRouter, Request, Response, HTTPException
@@ -622,3 +670,19 @@ def setup_auth_routes(auth_manager: AuthManager) -> APIRouter:
         return {"ok": False, "message": (result.get("error") or "Connection failed")[:300]}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 479:111
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 18:9
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 236:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

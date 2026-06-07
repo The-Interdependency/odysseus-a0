@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 668:179
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 195:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: deep_research
+#   module_name: deep_research
+#   module_kind: hmmm
+#   summary: IterResearch-style deep research engine.
+#   owner: hmmm
+#   public_surface: current_date_context, DeepResearcher
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: deep_research_boundaries
+#   summary: IterResearch-style deep research engine.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: deep_research
+#   summary: IterResearch-style deep research engine.
+#   exposes: current_date_context, DeepResearcher
+# === END CAPABILITIES ===
 # src/deep_research.py
 """
 IterResearch-style deep research engine.
@@ -919,3 +967,19 @@ class DeepResearcher:
         if self.category:
             stats["Category"] = self.category.capitalize()
         return stats
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 668:179
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 195:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

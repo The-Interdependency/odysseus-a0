@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 52:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 10:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: url_safety
+#   module_name: url_safety
+#   module_kind: hmmm
+#   summary: Outbound URL safety checks (SSRF hardening).
+#   owner: hmmm
+#   public_surface: check_outbound_url
+#   internal_surface: _default_resolver, _classify
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: url_safety_boundaries
+#   summary: Outbound URL safety checks (SSRF hardening).
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: url_safety
+#   summary: Outbound URL safety checks (SSRF hardening).
+#   exposes: check_outbound_url
+# === END CAPABILITIES ===
 """Outbound URL safety checks (SSRF hardening).
 
 Run before the server makes a request to a *user-supplied* URL — e.g. the custom
@@ -88,3 +136,19 @@ def check_outbound_url(
         if reason:
             return False, reason
     return True, "ok"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 52:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 10:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

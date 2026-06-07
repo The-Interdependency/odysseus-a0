@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 39:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: chroma_client
+#   module_name: chroma_client
+#   module_kind: hmmm
+#   summary: chroma_client.py
+#   owner: hmmm
+#   public_surface: get_chroma_client, reset_client
+#   internal_surface: _port_open
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: chroma_client_boundaries
+#   summary: chroma_client.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: chroma_client
+#   summary: chroma_client.py
+#   exposes: get_chroma_client, reset_client
+# === END CAPABILITIES ===
 """
 chroma_client.py
 
@@ -71,3 +119,19 @@ def reset_client():
     """Reset the singleton (e.g. after config change)."""
     global _client
     _client = None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 39:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 160:70
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: copilot_routes
+#   module_name: copilot_routes
+#   module_kind: route
+#   summary: GitHub Copilot device-flow login.
+#   owner: hmmm
+#   public_surface: setup_copilot_routes
+#   internal_surface: _prune_expired, _provision_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: copilot_routes_boundaries
+#   summary: GitHub Copilot device-flow login.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: copilot_routes
+#   summary: GitHub Copilot device-flow login.
+#   exposes: setup_copilot_routes
+# === END CAPABILITIES ===
 # routes/copilot_routes.py
 """GitHub Copilot device-flow login.
 
@@ -221,3 +269,19 @@ def setup_copilot_routes() -> APIRouter:
         return {"status": "cancelled"}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 160:70
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

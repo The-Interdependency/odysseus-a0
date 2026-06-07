@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 220:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 77:20
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tts_service
+#   module_name: tts_service
+#   module_kind: service
+#   summary: Multi-provider TTS service — dispatches to local Kokoro, OpenAI-compatible API, or browser.
+#   owner: hmmm
+#   public_surface: TTSService, get_tts_service
+#   internal_surface: _safe_speed, _KokoroPipeline
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tts_service_boundaries
+#   summary: Multi-provider TTS service — dispatches to local Kokoro, OpenAI-compatible API, or browser.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tts_service
+#   summary: Multi-provider TTS service — dispatches to local Kokoro, OpenAI-compatible API, or browser.
+#   exposes: TTSService, get_tts_service
+# === END CAPABILITIES ===
 # src/tts_service.py
 """Multi-provider TTS service — dispatches to local Kokoro, OpenAI-compatible API, or browser."""
 
@@ -293,3 +341,19 @@ def get_tts_service() -> TTSService:
     if _tts_service is None:
         _tts_service = TTSService()
     return _tts_service
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 220:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 77:20
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

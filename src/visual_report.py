@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1495:324
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 451:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: visual_report
+#   module_name: visual_report
+#   module_kind: hmmm
+#   summary: Generate a self-contained, styled HTML page from deep research results.
+#   owner: hmmm
+#   public_surface: generate_visual_report, json_dumps_str
+#   internal_surface: _autolink_urls, _md_to_html, _extract_headings, _apply_heading_ids, _inject_images, _category_css, _extract_report_title, _is_icon_or_logo_url, _json_for_script
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: visual_report_boundaries
+#   summary: Generate a self-contained, styled HTML page from deep research results.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: visual_report
+#   summary: Generate a self-contained, styled HTML page from deep research results.
+#   exposes: generate_visual_report, json_dumps_str
+# === END CAPABILITIES ===
 # src/visual_report.py
 """
 Generate a self-contained, styled HTML page from deep research results.
@@ -1916,3 +1964,19 @@ def _json_for_script(value) -> str:
 def json_dumps_str(s: str) -> str:
     """JSON-encode a string so it's safe to embed inside a <script> block."""
     return _json_for_script(s)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1495:324
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 451:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

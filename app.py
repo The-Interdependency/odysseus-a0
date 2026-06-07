@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 732:252
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 105:21
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 318:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: app
+#   module_name: app
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: register_static_mime_types, serve_generated_image, session_not_found_handler, invalid_file_upload_handler, llm_service_error_handler, web_search_error_handler, serve_index, serve_notes, serve_calendar, serve_cookbook, serve_email, serve_memory, serve_gallery, serve_tasks, serve_library, serve_backgrounds, serve_login, get_version, health_check, readiness_check, runtime_info
+#   internal_surface: _RequestTimeoutMiddleware, _RevalidatingStatic, _serve_html_with_nonce, _lifespan, _startup_event, _shutdown_event
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: app_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: app
+#   summary: hmmm
+#   exposes: register_static_mime_types, serve_generated_image, session_not_found_handler, invalid_file_upload_handler, llm_service_error_handler, web_search_error_handler, serve_index, serve_notes, serve_calendar, serve_cookbook, serve_email, serve_memory, serve_gallery, serve_tasks, serve_library, serve_backgrounds, serve_login, get_version, health_check, readiness_check, runtime_info
+# === END CAPABILITIES ===
 # app.py — slim orchestrator
 import mimetypes
 import os
@@ -1098,3 +1146,19 @@ async def _shutdown_event():
     except Exception as e:
         logger.warning(f"MCP shutdown error: {e}")
     logger.info("Application shutdown complete")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 732:252
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 105:21
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 318:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

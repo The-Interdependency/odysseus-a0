@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1368:133
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 483:41
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: email_server
+#   module_name: email_server
+#   module_kind: service
+#   summary: email_server.py
+#   owner: hmmm
+#   public_surface: list_tools, call_tool, run
+#   internal_surface: _b, _q, _uid_fetch_rows, _clean_header_value, _db_path, _list_accounts_raw, _resolve_account, _load_config, _imap_connect, _detect_sent_folder, _folder_name_from_list_line, _list_folder_lines, _resolve_folder, _folder_role_from_name, _decode_header, _extract_text, _get_cached_summaries, _list_emails, _result_sort_time, _list_emails_across_accounts, _search_emails, _list_attachments_from_msg, _extract_attachment_to_disk, _read_email, _read_email_across_accounts, _smtp_ready, _resolve_send_config, _smtp_connect, _send_email, _reply_to_email, _set_flag, _bulk_set_flag, _bulk_move, _search_uids, _move_message, _delete_email, _archive_email, _download_attachment
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: email_server_boundaries
+#   summary: email_server.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: email_server
+#   summary: email_server.py
+#   exposes: list_tools, call_tool, run
+# === END CAPABILITIES ===
 """
 email_server.py
 
@@ -1614,3 +1662,19 @@ async def run():
 
 if __name__ == "__main__":
     asyncio.run(run())
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1368:133
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 483:41
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

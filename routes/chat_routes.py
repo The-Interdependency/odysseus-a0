@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 999:264
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 45:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 383:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: chat_routes
+#   module_name: chat_routes
+#   module_kind: route
+#   summary: Chat routes — /api/chat, /api/chat_stream, /api/inject_context, /api/search.
+#   owner: hmmm
+#   public_surface: setup_chat_routes
+#   internal_surface: _stream_set, _session_url_matches_endpoint, _clear_orphaned_session_endpoint, _endpoint_cache_contains_model, _is_image_generation_session, _recover_empty_session_model, _set_user_time_from_request
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: chat_routes_boundaries
+#   summary: Chat routes — /api/chat, /api/chat_stream, /api/inject_context, /api/search.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: chat_routes
+#   summary: Chat routes — /api/chat, /api/chat_stream, /api/inject_context, /api/search.
+#   exposes: setup_chat_routes
+# === END CAPABILITIES ===
 """Chat routes — /api/chat, /api/chat_stream, /api/inject_context, /api/search."""
 
 import asyncio
@@ -1334,3 +1382,19 @@ def setup_chat_routes(
         return StreamingResponse(stream_rewrite(), media_type="text/event-stream")
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 999:264
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 45:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 383:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

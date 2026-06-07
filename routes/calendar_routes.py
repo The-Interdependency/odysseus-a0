@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1140:270
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 52:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 459:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: calendar_routes
+#   module_name: calendar_routes
+#   module_kind: route
+#   summary: Calendar routes — local SQLite-backed calendar CRUD.
+#   owner: hmmm
+#   public_surface: EventCreate, EventUpdate, parse_due_for_user, setup_calendar_routes
+#   internal_surface: _ics_naive_dtstart, _require_user, _get_or_404_calendar, _get_or_404_event, _ics_escape, _safe_ics_filename, _resolve_base_uid, _ensure_default_calendar, _parse_dt_pair, _parse_dt, _event_to_dict, _expand_rrule
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: calendar_routes_boundaries
+#   summary: Calendar routes — local SQLite-backed calendar CRUD.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: calendar_routes
+#   summary: Calendar routes — local SQLite-backed calendar CRUD.
+#   exposes: EventCreate, EventUpdate, parse_due_for_user, setup_calendar_routes
+# === END CAPABILITIES ===
 """Calendar routes — local SQLite-backed calendar CRUD."""
 
 import logging
@@ -1513,3 +1561,19 @@ def setup_calendar_routes() -> APIRouter:
         }
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1140:270
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 52:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 459:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1344:256
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 40:19
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 424:21
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: ai_interaction
+#   module_name: ai_interaction
+#   module_kind: hmmm
+#   summary: ai_interaction.py
+#   owner: hmmm
+#   public_surface: set_session_manager, get_session_manager, set_memory_manager, set_rag_manager, do_chat_with_model, do_ask_teacher, do_second_opinion, do_create_session, do_list_sessions, do_send_to_session, stream_ai_tool, do_pipeline, do_manage_session, do_manage_memory, do_list_models, do_manage_rag, do_ui_control, do_generate_image, dispatch_ai_tool
+#   internal_surface: _resolve_model
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: ai_interaction_boundaries
+#   summary: ai_interaction.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: ai_interaction
+#   summary: ai_interaction.py
+#   exposes: set_session_manager, get_session_manager, set_memory_manager, set_rag_manager, do_chat_with_model, do_ask_teacher, do_second_opinion, do_create_session, do_list_sessions, do_send_to_session, stream_ai_tool, do_pipeline, do_manage_session, do_manage_memory, do_list_models, do_manage_rag, do_ui_control, do_generate_image, dispatch_ai_tool
+# === END CAPABILITIES ===
 """
 ai_interaction.py
 
@@ -1822,3 +1870,19 @@ async def dispatch_ai_tool(
         result = {"error": f"Unknown AI interaction tool: {tool}"}
 
     return desc, result
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1344:256
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 40:19
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 424:21
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

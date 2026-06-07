@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 180:63
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 61:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: skill_extractor
+#   module_name: skill_extractor
+#   module_kind: service
+#   summary: skill_extractor.py
+#   owner: hmmm
+#   public_surface: maybe_extract_skill
+#   internal_surface: _skill_dicts, _has_duplicate_title
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: skill_extractor_boundaries
+#   summary: skill_extractor.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: skill_extractor
+#   summary: skill_extractor.py
+#   exposes: maybe_extract_skill
+# === END CAPABILITIES ===
 """
 skill_extractor.py
 
@@ -239,3 +287,19 @@ async def maybe_extract_skill(
         # distinguishable from outside.
         logger.warning("[skill-extract] FAILED: %s", e, exc_info=True)
         return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 180:63
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 61:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

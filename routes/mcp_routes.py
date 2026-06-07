@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 562:79
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 219:21
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: mcp_routes
+#   module_name: mcp_routes
+#   module_kind: route
+#   summary: MCP (Model Context Protocol) server management routes.
+#   owner: hmmm
+#   public_surface: setup_mcp_routes
+#   internal_surface: _mcp_oauth_base_dir, _resolve_mcp_oauth_path, _sanitize_mcp_oauth_config, _mcp_oauth_token_missing, _apply_mcp_oauth_env, _load_disabled_map, _oauth_authorize_page, _oauth_result_page
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: mcp_routes_boundaries
+#   summary: MCP (Model Context Protocol) server management routes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: mcp_routes
+#   summary: MCP (Model Context Protocol) server management routes.
+#   exposes: setup_mcp_routes
+# === END CAPABILITIES ===
 # routes/mcp_routes.py
 """MCP (Model Context Protocol) server management routes."""
 import json
@@ -683,3 +731,19 @@ def _oauth_result_page(title: str, message: str, success: bool = False) -> str:
   <h2>{safe_title}</h2>
   <p>{safe_message}</p>
 </div></body></html>"""
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 562:79
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 219:21
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

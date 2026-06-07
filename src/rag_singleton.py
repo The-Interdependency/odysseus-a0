@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 33:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 9:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: rag_singleton
+#   module_name: rag_singleton
+#   module_kind: hmmm
+#   summary: RAG singleton instance for the application.
+#   owner: hmmm
+#   public_surface: get_rag_manager
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: rag_singleton_boundaries
+#   summary: RAG singleton instance for the application.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: rag_singleton
+#   summary: RAG singleton instance for the application.
+#   exposes: get_rag_manager
+# === END CAPABILITIES ===
 """
 RAG singleton instance for the application.
 """
@@ -59,3 +107,19 @@ def get_rag_manager():
         rag_instance = None
 
     return rag_instance
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 33:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 9:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

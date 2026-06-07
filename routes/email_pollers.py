@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 392:708
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 35:0
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 365:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: email_pollers
+#   module_name: email_pollers
+#   module_kind: route
+#   summary: email_pollers.py
+#   owner: hmmm
+#   public_surface: none
+#   internal_surface: _owner_for_email_account, _emit_progress, _run_auto_summarize_once, _latest_inbox_fallback_uids, _auto_summarize_pass, _auto_summarize_pass_single, _auto_summarize_poller, _scheduled_poll_once, _scheduled_email_poller, _inprocess_pollers_enabled, _start_poller
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: email_pollers_boundaries
+#   summary: email_pollers.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: email_pollers
+#   summary: email_pollers.py
+#   exposes: none
+# === END CAPABILITIES ===
 """
 email_pollers.py
 
@@ -1139,3 +1187,19 @@ def _start_poller():
 
         # Store for the router lifespan / first-request hook
         _start_poller._deferred = _deferred_start
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 392:708
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 35:0
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 365:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

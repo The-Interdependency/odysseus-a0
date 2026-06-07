@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 123:47
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 55:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: migrate_faiss_to_chroma
+#   module_name: migrate_faiss_to_chroma
+#   module_kind: hmmm
+#   summary: migrate_faiss_to_chroma.py
+#   owner: hmmm
+#   public_surface: migrate_memories, migrate_rag
+#   internal_surface: _load_json, _memory_map, _rag_docstore
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: migrate_faiss_to_chroma_boundaries
+#   summary: migrate_faiss_to_chroma.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: migrate_faiss_to_chroma
+#   summary: migrate_faiss_to_chroma.py
+#   exposes: migrate_memories, migrate_rag
+# === END CAPABILITIES ===
 """
 migrate_faiss_to_chroma.py
 
@@ -171,3 +219,19 @@ if __name__ == "__main__":
     migrate_memories()
     migrate_rag()
     logger.info("Migration complete")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 123:47
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 55:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

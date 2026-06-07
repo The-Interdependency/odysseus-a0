@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 311:107
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 116:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: skill_format
+#   module_name: skill_format
+#   module_kind: service
+#   summary: SKILL.md parser & writer.
+#   owner: hmmm
+#   public_surface: slugify, parse_frontmatter, emit_frontmatter, parse_body, emit_body, Skill
+#   internal_surface: _parse_scalar, _split_top_level, _emit_scalar, _as_list, _as_float, _parse_list_lines, _now_iso
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: skill_format_boundaries
+#   summary: SKILL.md parser & writer.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: skill_format
+#   summary: SKILL.md parser & writer.
+#   exposes: slugify, parse_frontmatter, emit_frontmatter, parse_body, emit_body, Skill
+# === END CAPABILITIES ===
 """SKILL.md parser & writer.
 
 Reads/writes a single skill from a `SKILL.md` file with YAML frontmatter
@@ -442,3 +490,19 @@ class Skill:
 
 def _now_iso() -> str:
     return datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 311:107
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 116:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

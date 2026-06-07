@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 96:37
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 34:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: preset_routes
+#   module_name: preset_routes
+#   module_kind: route
+#   summary: Preset routes — /api/presets GET, /api/presets/custom POST, user templates CRUD.
+#   owner: hmmm
+#   public_surface: UserTemplateRequest, setup_preset_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: preset_routes_boundaries
+#   summary: Preset routes — /api/presets GET, /api/presets/custom POST, user templates CRUD.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: preset_routes
+#   summary: Preset routes — /api/presets GET, /api/presets/custom POST, user templates CRUD.
+#   exposes: UserTemplateRequest, setup_preset_routes
+# === END CAPABILITIES ===
 """Preset routes — /api/presets GET, /api/presets/custom POST, user templates CRUD."""
 
 import logging
@@ -121,3 +169,19 @@ def setup_preset_routes(preset_manager) -> APIRouter:
         return {"ok": True}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 96:37
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 34:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

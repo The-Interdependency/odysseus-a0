@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1266:206
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 52:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 498:53
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: skills_routes
+#   module_name: skills_routes
+#   module_kind: route
+#   summary: REST API for the Skills system.
+#   owner: hmmm
+#   public_surface: SkillAddRequest, SkillImportUrlRequest, SkillUpdateRequest, run_scheduled_skill_audit, setup_skills_routes
+#   internal_surface: _skill_test_task, _eval_skill_run, _eval_skill_necessity, _should_check_retrieval_precision, _eval_skill_retrieval_precision, _run_skill_test_job, _audit_auto_publish_policy, _skill_duplicate_blocker, _audit_flag_text, _audit_generic_blocker, _audit_finalize_status, _apply_skill_md, _run_skill_test_once, _improve_skill_md, _audit_one_skill, _run_audit_all_job, _resolve_audit_models
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: skills_routes_boundaries
+#   summary: REST API for the Skills system.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: skills_routes
+#   summary: REST API for the Skills system.
+#   exposes: SkillAddRequest, SkillImportUrlRequest, SkillUpdateRequest, run_scheduled_skill_audit, setup_skills_routes
+# === END CAPABILITIES ===
 # routes/skills_routes.py
 """REST API for the Skills system.
 
@@ -1576,3 +1624,19 @@ def setup_skills_routes(skills_manager: SkillsManager) -> APIRouter:
         return {"skills": results, "query": query, "count": len(results)}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1266:206
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 52:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 498:53
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

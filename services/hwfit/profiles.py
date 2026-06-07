@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 125:106
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 38:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: profiles
+#   module_name: profiles
+#   module_kind: service
+#   summary: Compute intelligent llama.cpp serve profiles from detected hardware.
+#   owner: hmmm
+#   public_surface: compute_serve_profiles
+#   internal_surface: _weights_gb, _kv_gb, _n_layers, _cpu_moe_for_budget
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: profiles_boundaries
+#   summary: Compute intelligent llama.cpp serve profiles from detected hardware.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: profiles
+#   summary: Compute intelligent llama.cpp serve profiles from detected hardware.
+#   exposes: compute_serve_profiles
+# === END CAPABILITIES ===
 """Compute intelligent llama.cpp serve profiles from detected hardware.
 
 Given a system (VRAM/RAM/arch) and a model, produce 1-4 ready-to-launch
@@ -227,3 +275,19 @@ def compute_serve_profiles(system, model, serve_weights_gb=None, serve_quant=Non
         seen.add(sig)
         deduped.append(p)
     return deduped
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 125:106
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 38:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

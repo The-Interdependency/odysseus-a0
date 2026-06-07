@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 61:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 25:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: demo_account
+#   module_name: demo_account
+#   module_kind: hmmm
+#   summary: Create/remove the switchable, non-default 'Demo' EmailAccount in Odysseus.
+#   owner: hmmm
+#   public_surface: setup, teardown
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: demo_account_boundaries
+#   summary: Create/remove the switchable, non-default 'Demo' EmailAccount in Odysseus.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: demo_account
+#   summary: Create/remove the switchable, non-default 'Demo' EmailAccount in Odysseus.
+#   exposes: setup, teardown
+# === END CAPABILITIES ===
 """Create/remove the switchable, non-default 'Demo' EmailAccount in Odysseus.
 
 Mirrors the existing local-Dovecot account (localhost:31143, STARTTLS) but points
@@ -86,3 +134,19 @@ if __name__ == "__main__":
         raise SystemExit(teardown())
     print(__doc__)
     raise SystemExit(2)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 61:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 25:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

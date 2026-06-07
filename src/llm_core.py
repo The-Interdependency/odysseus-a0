@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1366:334
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:11
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 543:57
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: llm_core
+#   module_name: llm_core
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: LLMConfig, note_model_activity, seconds_since_model_activity, list_model_ids, normalize_model_id, llm_call, llm_call_with_fallback, llm_call_async_with_fallback, llm_call_async, stream_llm, stream_llm_with_fallback
+#   internal_surface: _get_cache_key, _harmony_suffix_hold_len, _HarmonyStreamRouter, _stream_delta_event, _model_activity_key, _host_key, _is_host_dead, _mark_host_dead, _clear_host_dead, _get_http_client, _get_cached_response, _set_cached_response, _is_ollama_native_url, _ollama_api_root, _normalize_ollama_url, _ollama_normalize_tool_messages, _build_ollama_payload, _parse_ollama_response, _host_match, _detect_provider, _provider_headers, _provider_label, _format_upstream_error, _uses_max_completion_tokens, _restricts_temperature, _supports_thinking, _convert_openai_content_to_anthropic, _build_anthropic_payload, _build_anthropic_headers, _parse_anthropic_response, _as_content_blocks, _sanitize_llm_messages, _normalize_anthropic_url, _model_list_base, _parse_model_cache, _configured_cached_model_ids, _dedupe_candidates, _summarize_stream_error
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: llm_core_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: llm_core
+#   summary: hmmm
+#   exposes: LLMConfig, note_model_activity, seconds_since_model_activity, list_model_ids, normalize_model_id, llm_call, llm_call_with_fallback, llm_call_async_with_fallback, llm_call_async, stream_llm, stream_llm_with_fallback
+# === END CAPABILITIES ===
 # src/llm_core.py
 import httpx
 import asyncio
@@ -1811,3 +1859,19 @@ async def stream_llm_with_fallback(candidates, messages, **kwargs):
     # Every candidate failed pre-content — surface the last error.
     if last_error:
         yield last_error
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1366:334
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:11
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 543:57
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

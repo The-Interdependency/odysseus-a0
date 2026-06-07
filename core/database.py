@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1423:431
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 46:41
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 875:89
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: database
+#   module_name: database
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: utcnow_naive, TimestampMixin, set_sqlite_pragma, EncryptedText, Session, ChatMessage, Document, DocumentVersion, GalleryAlbum, GalleryImage, EmailAccount, ModelEndpoint, McpServer, Comparison, Signature, ApiToken, Webhook, UserTool, UserToolData, CrewMember, ScheduledTask, EditorDraft, TaskRun, Memory, Note, CalendarCal, CalendarEvent, Integration, init_db, get_db, get_db_session, bulk_insert_messages, cleanup_old_sessions, get_session_stats, get_detailed_stats, update_session_last_accessed, get_session_mode, set_session_mode, get_session_by_id, get_upcoming_events, archive_session
+#   internal_surface: _migrate_add_last_message_at_column, _migrate_add_document_archived_column, _migrate_add_owner_column, _migrate_model_endpoints, _migrate_add_hidden_models_column, _migrate_add_model_endpoint_owner_column, _migrate_add_model_type_column, _migrate_add_model_endpoint_refresh_columns, _migrate_add_task_run_model_column, _migrate_add_supports_tools_column, _migrate_add_cached_models_column, _migrate_add_pinned_models_column, _migrate_add_notes_sort_order, _migrate_add_mode_column, _migrate_add_folder_column, _migrate_add_token_columns, _migrate_add_owner_to_table, _migrate_add_multiuser_owner_columns, _migrate_add_api_token_scopes_column, _migrate_assign_legacy_owner, _migrate_backfill_document_owner_from_session, _migrate_add_tidy_verdict, _migrate_add_doc_source_email_cols, _migrate_add_task_automation_columns, _migrate_add_oauth_config, _migrate_add_disabled_tools, _migrate_add_mcp_oauth_tokens_column, _migrate_add_task_v2_columns, _migrate_drop_ping_notes_tasks, _migrate_add_notifications_enabled, _migrate_add_crew_member_id, _migrate_add_assistant_columns, _migrate_seed_email_account, _migrate_chat_messages_fts, _migrate_add_email_smtp_security, _migrate_encrypt_endpoint_keys, _migrate_encrypt_signatures, _migrate_encrypt_email_passwords, _migrate_add_calendar_is_utc, _migrate_add_calendar_origin, _migrate_add_calendar_account_id, _migrate_add_calendar_metadata
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: database_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: database
+#   summary: hmmm
+#   exposes: utcnow_naive, TimestampMixin, set_sqlite_pragma, EncryptedText, Session, ChatMessage, Document, DocumentVersion, GalleryAlbum, GalleryImage, EmailAccount, ModelEndpoint, McpServer, Comparison, Signature, ApiToken, Webhook, UserTool, UserToolData, CrewMember, ScheduledTask, EditorDraft, TaskRun, Memory, Note, CalendarCal, CalendarEvent, Integration, init_db, get_db, get_db_session, bulk_insert_messages, cleanup_old_sessions, get_session_stats, get_detailed_stats, update_session_last_accessed, get_session_mode, set_session_mode, get_session_by_id, get_upcoming_events, archive_session
+# === END CAPABILITIES ===
 import os
 import logging
 import sqlite3
@@ -2071,3 +2119,19 @@ def archive_session(session_id: str):
 
 
 init_db()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1423:431
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 46:41
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 875:89
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 37:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: readiness
+#   module_name: readiness
+#   module_kind: hmmm
+#   summary: Ithaca anchor — local-instance readiness / integrity self-check.
+#   owner: hmmm
+#   public_surface: check_readiness
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: readiness_boundaries
+#   summary: Ithaca anchor — local-instance readiness / integrity self-check.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: readiness
+#   summary: Ithaca anchor — local-instance readiness / integrity self-check.
+#   exposes: check_readiness
+# === END CAPABILITIES ===
 """Ithaca anchor — local-instance readiness / integrity self-check.
 
 Beyond ``/api/health``'s liveness ping, this confirms the self-hosted instance is
@@ -59,3 +107,19 @@ def check_readiness() -> Dict[str, object]:
         "checks": checks,
         "timestamp": datetime.utcnow().isoformat(),
     }
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 37:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

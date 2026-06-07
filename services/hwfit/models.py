@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 203:65
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:8
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 45:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: models
+#   module_name: models
+#   module_kind: service
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: infer_quantization_from_name, is_prequantized, params_b, estimate_memory_gb, best_quant_for_budget, infer_use_case, get_models, model_catalog_path
+#   internal_surface: _normalize_model_entry, _active_params_b
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: models_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: models
+#   summary: hmmm
+#   exposes: infer_quantization_from_name, is_prequantized, params_b, estimate_memory_gb, best_quant_for_budget, infer_use_case, get_models, model_catalog_path
+# === END CAPABILITIES ===
 import json
 import os
 import re
@@ -266,3 +314,19 @@ def get_models():
 
 def model_catalog_path():
     return os.path.join(os.path.dirname(__file__), "data", "hf_models.json")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 203:65
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:8
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 45:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

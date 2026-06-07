@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 91:59
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 20:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: gallery_helpers
+#   module_name: gallery_helpers
+#   module_kind: route
+#   summary: gallery_helpers.py — extracted helpers, models, and small utilities.
+#   owner: hmmm
+#   public_surface: GalleryPatch
+#   internal_surface: _extract_exif, _image_to_dict, _owner_filter, _human_size
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: gallery_helpers_boundaries
+#   summary: gallery_helpers.py — extracted helpers, models, and small utilities.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: gallery_helpers
+#   summary: gallery_helpers.py — extracted helpers, models, and small utilities.
+#   exposes: GalleryPatch
+# === END CAPABILITIES ===
 """gallery_helpers.py — extracted helpers, models, and small utilities.
 
 Imported by gallery_routes.py."""
@@ -142,3 +190,19 @@ def _human_size(nbytes):
             return f"{nbytes:.1f} {unit}"
         nbytes /= 1024
     return f"{nbytes:.1f} PB"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 91:59
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 20:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

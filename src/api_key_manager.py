@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 57:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 30:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: api_key_manager
+#   module_name: api_key_manager
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: APIKeyManager
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: api_key_manager_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: api_key_manager
+#   summary: hmmm
+#   exposes: APIKeyManager
+# === END CAPABILITIES ===
 import os
 import json
 import logging
@@ -83,3 +131,19 @@ class APIKeyManager:
                 logger.warning("Failed to decrypt API key for %s: %s", provider, e)
         return decrypted
 
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 57:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 30:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

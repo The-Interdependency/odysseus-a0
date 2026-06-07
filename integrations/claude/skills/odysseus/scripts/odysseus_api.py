@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 169:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 72:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: odysseus_api
+#   module_name: odysseus_api
+#   module_kind: hmmm
+#   summary: Small Odysseus scoped API helper for Codex terminal sessions.
+#   owner: hmmm
+#   public_surface: main
+#   internal_surface: _usage, _config
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: odysseus_api_boundaries
+#   summary: Small Odysseus scoped API helper for Codex terminal sessions.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: odysseus_api
+#   summary: Small Odysseus scoped API helper for Codex terminal sessions.
+#   exposes: main
+# === END CAPABILITIES ===
 """Small Odysseus scoped API helper for Codex terminal sessions."""
 
 from __future__ import annotations
@@ -184,3 +232,19 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 169:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 72:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

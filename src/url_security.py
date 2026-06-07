@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 70:39
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 26:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: url_security
+#   module_name: url_security
+#   module_kind: hmmm
+#   summary: URL validation helpers for server-side outbound requests.
+#   owner: hmmm
+#   public_surface: is_public_http_url, validate_public_http_url
+#   internal_surface: _resolve_hostname_ips, _blocked_ip, _host_resolves_publicly
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: url_security_boundaries
+#   summary: URL validation helpers for server-side outbound requests.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: url_security
+#   summary: URL validation helpers for server-side outbound requests.
+#   exposes: is_public_http_url, validate_public_http_url
+# === END CAPABILITIES ===
 """URL validation helpers for server-side outbound requests."""
 
 from __future__ import annotations
@@ -92,3 +140,19 @@ def validate_public_http_url(url: str, *, max_length: int = 2048) -> str:
     if not is_public_http_url(cleaned):
         raise ValueError("URL must point to a public HTTP(S) endpoint")
     return cleaned
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 70:39
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 26:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

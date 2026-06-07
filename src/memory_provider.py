@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 249:50
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 74:28
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: memory_provider
+#   module_name: memory_provider
+#   module_kind: hmmm
+#   summary: Memory provider interfaces for native and external memory systems.
+#   owner: hmmm
+#   public_surface: MemoryRecord, MemorySearchHit, MemoryProvider, NativeMemoryProvider, MemoryProviderRegistry
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: memory_provider_boundaries
+#   summary: Memory provider interfaces for native and external memory systems.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: memory_provider
+#   summary: Memory provider interfaces for native and external memory systems.
+#   exposes: MemoryRecord, MemorySearchHit, MemoryProvider, NativeMemoryProvider, MemoryProviderRegistry
+# === END CAPABILITIES ===
 """Memory provider interfaces for native and external memory systems."""
 
 from __future__ import annotations
@@ -318,3 +366,19 @@ class MemoryProviderRegistry:
             if isinstance(function_name, str) and function_name:
                 return function_name
         raise ValueError("Memory provider tool schema is missing a tool name")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 249:50
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 74:28
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 640:110
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 34:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 277:36
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: codex_routes
+#   module_name: codex_routes
+#   module_kind: route
+#   summary: Codex integration routes.
+#   owner: hmmm
+#   public_surface: setup_codex_routes, setup_claude_routes
+#   internal_surface: _as_owner, _scope_owner, _find_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: codex_routes_boundaries
+#   summary: Codex integration routes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: codex_routes
+#   summary: Codex integration routes.
+#   exposes: setup_codex_routes, setup_claude_routes
+# === END CAPABILITIES ===
 """Codex integration routes.
 
 These are small HTTP surfaces intended for the Codex plugin/MCP bridge. They
@@ -780,3 +828,19 @@ def setup_claude_routes() -> APIRouter:
         return StreamingResponse(buf, media_type="application/zip", headers=headers)
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 640:110
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 34:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 277:36
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

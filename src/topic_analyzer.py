@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 70:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 22:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: topic_analyzer
+#   module_name: topic_analyzer
+#   module_kind: hmmm
+#   summary: Topic analysis for conversations — deduplicated from app.py.
+#   owner: hmmm
+#   public_surface: analyze_topics
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: topic_analyzer_boundaries
+#   summary: Topic analysis for conversations — deduplicated from app.py.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: topic_analyzer
+#   summary: Topic analysis for conversations — deduplicated from app.py.
+#   exposes: analyze_topics
+# === END CAPABILITIES ===
 """
 Topic analysis for conversations — deduplicated from app.py.
 Used by /api/conversations/topics and /api/memory/extract fallback.
@@ -102,3 +150,19 @@ def analyze_topics(session_manager, owner: str = None) -> Dict[str, Any]:
 
     results.sort(key=lambda x: x["frequency"], reverse=True)
     return {"topics": results, "total_topics": len(results)}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 70:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 22:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

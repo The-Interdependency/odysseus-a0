@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 64:47
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: claim_ownerless
+#   module_name: claim_ownerless
+#   module_kind: hmmm
+#   summary: Claim all ownerless data for a specific user.
+#   owner: hmmm
+#   public_surface: claim_json_entries, main
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: claim_ownerless_boundaries
+#   summary: Claim all ownerless data for a specific user.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: claim_ownerless
+#   summary: Claim all ownerless data for a specific user.
+#   exposes: claim_json_entries, main
+# === END CAPABILITIES ===
 """Claim all ownerless data for a specific user.
 
 Run once after enabling multi-user auth to assign existing data to the admin.
@@ -96,3 +144,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 64:47
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

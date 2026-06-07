@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 118:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: ranking
+#   module_name: ranking
+#   module_kind: service
+#   summary: Search result ranking based on relevance, source quality, and recency.
+#   owner: hmmm
+#   public_surface: recency_score, rank_search_results
+#   internal_surface: _utcnow_naive, _domain, _has_word
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: ranking_boundaries
+#   summary: Search result ranking based on relevance, source quality, and recency.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: ranking
+#   summary: Search result ranking based on relevance, source quality, and recency.
+#   exposes: recency_score, rank_search_results
+# === END CAPABILITIES ===
 """Search result ranking based on relevance, source quality, and recency."""
 
 import re
@@ -162,3 +210,19 @@ def rank_search_results(query: str, results: List[dict]) -> List[dict]:
 
     ranked.sort(key=lambda x: x[0], reverse=True)
     return [r for _, r in ranked]
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 118:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

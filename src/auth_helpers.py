@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 52:89
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: auth_helpers
+#   module_name: auth_helpers
+#   module_kind: hmmm
+#   summary: Shared auth helpers used by all route files.
+#   owner: hmmm
+#   public_surface: get_current_user, effective_user, require_user, require_privilege, owner_filter
+#   internal_surface: _auth_disabled
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: auth_helpers_boundaries
+#   summary: Shared auth helpers used by all route files.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: auth_helpers
+#   summary: Shared auth helpers used by all route files.
+#   exposes: get_current_user, effective_user, require_user, require_privilege, owner_filter
+# === END CAPABILITIES ===
 """Shared auth helpers used by all route files."""
 
 import os
@@ -125,3 +173,19 @@ def owner_filter(query, model_cls, user: str, *, include_shared: bool = True):
     if include_shared:
         return query.filter((model_cls.owner == user) | (model_cls.owner == None))  # noqa: E711
     return query.filter(model_cls.owner == user)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 52:89
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

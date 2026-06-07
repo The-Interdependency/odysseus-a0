@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 260:72
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 97:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: embedding_routes
+#   module_name: embedding_routes
+#   module_kind: route
+#   summary: Routes for managing local fastembed embedding models and custom endpoints.
+#   owner: hmmm
+#   public_surface: setup_embedding_routes
+#   internal_surface: _cache_dir, _model_cache_name, _model_cache_path, _is_downloaded, _active_model, _dir_size_mb, _load_custom_endpoint, _save_custom_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: embedding_routes_boundaries
+#   summary: Routes for managing local fastembed embedding models and custom endpoints.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: embedding_routes
+#   summary: Routes for managing local fastembed embedding models and custom endpoints.
+#   exposes: setup_embedding_routes
+# === END CAPABILITIES ===
 # routes/embedding_routes.py
 """Routes for managing local fastembed embedding models and custom endpoints."""
 import os
@@ -359,3 +407,19 @@ def setup_embedding_routes():
         return {"success": True}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 260:72
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 97:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

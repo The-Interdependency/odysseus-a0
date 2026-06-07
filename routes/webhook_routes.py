@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 287:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 119:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: webhook_routes
+#   module_name: webhook_routes
+#   module_kind: route
+#   summary: Webhook, API Token, and sync chat routes.
+#   owner: hmmm
+#   public_surface: setup_webhook_routes
+#   internal_surface: _select_api_chat_fallback_endpoint, _caller_owns_session
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: webhook_routes_boundaries
+#   summary: Webhook, API Token, and sync chat routes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: webhook_routes
+#   summary: Webhook, API Token, and sync chat routes.
+#   exposes: setup_webhook_routes
+# === END CAPABILITIES ===
 """Webhook, API Token, and sync chat routes."""
 
 import asyncio
@@ -376,3 +424,19 @@ def setup_webhook_routes(
         return {"response": reply, "session_id": session_id, "model": sess.model}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 287:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 119:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

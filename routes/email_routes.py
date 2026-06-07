@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 2500:492
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 85:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1084:83
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: email_routes
+#   module_name: email_routes
+#   module_kind: route
+#   summary: email_routes.py
+#   owner: hmmm
+#   public_surface: setup_email_routes
+#   internal_surface: _email_tag_owner_aliases, _email_tag_owner_clause, _record_email_received_events, _folder_name_from_list_line, _list_imap_folders, _resolve_mail_folder, _folder_role_from_name, _uid_bytes, _uid_exists, _imap_uid_search, _imap_uid_fetch, _uid_from_fetch_meta, _smtp_ready, _resolve_send_config, _store_email_flag, _move_email_message, _apply_odysseus_headers, _envelope_recipients, _md_to_email_html, _EmailHtmlSanitizer, _sanitize_email_html
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: email_routes_boundaries
+#   summary: email_routes.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: email_routes
+#   summary: email_routes.py
+#   exposes: setup_email_routes
+# === END CAPABILITIES ===
 """
 email_routes.py
 
@@ -3214,3 +3262,19 @@ def setup_email_routes():
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 2500:492
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 85:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1084:83
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

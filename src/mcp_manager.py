@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 483:138
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 163:24
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: mcp_manager
+#   module_name: mcp_manager
+#   module_kind: hmmm
+#   summary: mcp_manager.py
+#   owner: hmmm
+#   public_surface: mcp_tool_is_readonly, McpManager
+#   internal_surface: _format_mcp_connection_error, _sanitize_schema_token, _format_mcp_params
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: mcp_manager_boundaries
+#   summary: mcp_manager.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: mcp_manager
+#   summary: mcp_manager.py
+#   exposes: mcp_tool_is_readonly, McpManager
+# === END CAPABILITIES ===
 """
 mcp_manager.py
 
@@ -670,3 +718,19 @@ class McpManager:
         self._cached_prompt_desc = result
         self._cached_prompt_desc_key = cache_key
         return result
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 483:138
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 163:24
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

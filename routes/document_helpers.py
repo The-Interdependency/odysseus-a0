@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 159:67
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 42:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: document_helpers
+#   module_name: document_helpers
+#   module_kind: route
+#   summary: document_helpers.py — Pydantic models, doc serializers, owner gating, file-locator helpers shared with docu...
+#   owner: hmmm
+#   public_surface: DocumentCreate, DocumentUpdate, DocumentPatch
+#   internal_surface: _doc_to_dict, _version_to_dict, _verify_doc_owner, _owner_session_filter, _slug, _upload_path_inside, _resolve_user_upload_path, _locate_upload, _assert_pdf_marker_upload_owned, _derive_title
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: document_helpers_boundaries
+#   summary: document_helpers.py — Pydantic models, doc serializers, owner gating, file-locator helpers shared with docu...
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: document_helpers
+#   summary: document_helpers.py — Pydantic models, doc serializers, owner gating, file-locator helpers shared with docu...
+#   exposes: DocumentCreate, DocumentUpdate, DocumentPatch
+# === END CAPABILITIES ===
 """document_helpers.py — Pydantic models, doc serializers, owner gating, file-locator helpers shared with document_routes.py."""
 
 """Document routes — CRUD for living documents with version history."""
@@ -235,3 +283,19 @@ def _derive_title(content: str) -> str:
             return title or "Untitled"
 
     return "Untitled"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 159:67
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 42:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

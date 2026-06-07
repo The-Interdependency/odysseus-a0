@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 321:72
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 127:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: content
+#   module_name: content
+#   module_kind: service
+#   summary: Webpage content fetching with caching, PDF extraction, and summarization helpers.
+#   owner: hmmm
+#   public_surface: fetch_webpage_content, extract_key_points, get_tldr, extract_quotes, extract_statistics
+#   internal_surface: _is_private_address, _resolve_hostname_ips, _public_http_url, _get_public_url, _extract_meta, _extract_og_image, _extract_lists, _extract_tables, _extract_code_blocks, _detect_js_frameworks, _empty_result, _cache_result
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: content_boundaries
+#   summary: Webpage content fetching with caching, PDF extraction, and summarization helpers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: content
+#   summary: Webpage content fetching with caching, PDF extraction, and summarization helpers.
+#   exposes: fetch_webpage_content, extract_key_points, get_tldr, extract_quotes, extract_statistics
+# === END CAPABILITIES ===
 """Webpage content fetching with caching, PDF extraction, and summarization helpers."""
 
 import copy
@@ -410,3 +458,19 @@ def extract_statistics(text: str) -> List[str]:
         re.IGNORECASE,
     )
     return [m.group(0).strip() for m in pattern.finditer(text)]
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 321:72
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 16:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 127:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 135:103
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:11
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: copilot
+#   module_name: copilot
+#   module_kind: hmmm
+#   summary: GitHub Copilot provider support.
+#   owner: hmmm
+#   public_surface: device_code_url, access_token_url, normalize_domain, enterprise_base, is_copilot_base, copilot_headers, request_device_code, poll_access_token, fetch_models, request_flags, apply_request_headers
+#   internal_surface: _oauth_post_headers
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: copilot_boundaries
+#   summary: GitHub Copilot provider support.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: copilot
+#   summary: GitHub Copilot provider support.
+#   exposes: device_code_url, access_token_url, normalize_domain, enterprise_base, is_copilot_base, copilot_headers, request_device_code, poll_access_token, fetch_models, request_flags, apply_request_headers
+# === END CAPABILITIES ===
 # src/copilot.py
 """GitHub Copilot provider support.
 
@@ -251,3 +299,19 @@ def apply_request_headers(headers: Dict[str, str], messages) -> Dict[str, str]:
         headers["Copilot-Vision-Request"] = "true"
     return headers
 
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 135:103
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:11
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 40:38
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 15:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: font_routes
+#   module_name: font_routes
+#   module_kind: route
+#   summary: Custom font discovery — lists user-supplied font files in static/fonts/custom/.
+#   owner: hmmm
+#   public_surface: setup_font_routes
+#   internal_surface: _split_family_token, _derive_family
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: font_routes_boundaries
+#   summary: Custom font discovery — lists user-supplied font files in static/fonts/custom/.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: font_routes
+#   summary: Custom font discovery — lists user-supplied font files in static/fonts/custom/.
+#   exposes: setup_font_routes
+# === END CAPABILITIES ===
 """Custom font discovery — lists user-supplied font files in static/fonts/custom/."""
 import os
 import re
@@ -53,3 +101,19 @@ def setup_font_routes():
         return {"fonts": families}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 40:38
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 15:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

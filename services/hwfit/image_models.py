@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 341:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 14:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: image_models
+#   module_name: image_models
+#   module_kind: service
+#   summary: Image generation model registry and VRAM fitting for Cookbook.
+#   owner: hmmm
+#   public_surface: get_image_models, rank_image_models
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: image_models_boundaries
+#   summary: Image generation model registry and VRAM fitting for Cookbook.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: image_models
+#   summary: Image generation model registry and VRAM fitting for Cookbook.
+#   exposes: get_image_models, rank_image_models
+# === END CAPABILITIES ===
 """Image generation model registry and VRAM fitting for Cookbook."""
 
 # Curated registry of image generation models supported by diffusers.
@@ -374,3 +422,19 @@ def rank_image_models(system, search=None, sort="fit"):
         results.sort(key=lambda x: (-x["score"],))
 
     return results
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 341:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 14:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

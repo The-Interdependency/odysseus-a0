@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 31:55
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 1:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 4:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: research_utils
+#   module_name: research_utils
+#   module_kind: hmmm
+#   summary: Shared utilities for the deep research system.
+#   owner: hmmm
+#   public_surface: strip_thinking, is_low_quality
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: research_utils_boundaries
+#   summary: Shared utilities for the deep research system.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: research_utils
+#   summary: Shared utilities for the deep research system.
+#   exposes: strip_thinking, is_low_quality
+# === END CAPABILITIES ===
 # src/research_utils.py
 """Shared utilities for the deep research system.
 
@@ -61,3 +109,19 @@ def is_low_quality(summary: str) -> bool:
         return any(marker in low for marker in LOW_QUALITY_MARKERS)
     except Exception:
         return False  # fail open
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 31:55
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 1:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 4:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

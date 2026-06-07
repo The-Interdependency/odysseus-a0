@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 134:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: caldav_writeback
+#   module_name: caldav_writeback
+#   module_kind: hmmm
+#   summary: CalDAV write-back: push local create/update/delete out to the remote (800).
+#   owner: hmmm
+#   public_surface: build_event_ical, find_remote_calendar, push_event, writeback_event
+#   internal_surface: _stable_cal_id, _discover_calendars, _writeback_blocking
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: caldav_writeback_boundaries
+#   summary: CalDAV write-back: push local create/update/delete out to the remote (800).
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: caldav_writeback
+#   summary: CalDAV write-back: push local create/update/delete out to the remote (800).
+#   exposes: build_event_ical, find_remote_calendar, push_event, writeback_event
+# === END CAPABILITIES ===
 """CalDAV write-back: push local create/update/delete out to the remote (#800).
 
 ``src/caldav_sync.py`` is a one-way pull (remote → local). So events created,
@@ -208,3 +256,19 @@ async def writeback_event(owner: str, calendar_source: str, calendar_id: str,
     except Exception as e:
         logger.exception("CalDAV write-back raised")
         return {"ok": False, "error": str(e)[:200]}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 134:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

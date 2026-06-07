@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 331:129
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 18:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 123:14
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: caldav_sync
+#   module_name: caldav_sync
+#   module_kind: hmmm
+#   summary: CalDAV → local SQLite sync.
+#   owner: hmmm
+#   public_surface: validate_caldav_url, sync_caldav
+#   internal_surface: _private_caldav_allowed, _validate_caldav_address, _validate_caldav_ip, _resolve_caldav_host_ips, _validate_caldav_hostname, _stable_cal_id, _to_utc_naive, _find_existing_event, _google_caldav_events_url, _open_url_as_calendar, _sync_blocking, _load_caldav_accounts
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: caldav_sync_boundaries
+#   summary: CalDAV → local SQLite sync.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: caldav_sync
+#   summary: CalDAV → local SQLite sync.
+#   exposes: validate_caldav_url, sync_caldav
+# === END CAPABILITIES ===
 """CalDAV → local SQLite sync.
 
 The Settings UI lets users save CalDAV credentials, but the original
@@ -486,3 +534,19 @@ async def sync_caldav(owner: str) -> dict:
         for err in result.get("errors", []):
             totals["errors"].append(f"{label}: {err}")
     return totals
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 331:129
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 18:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 123:14
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

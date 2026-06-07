@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 64:43
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: prefs_routes
+#   module_name: prefs_routes
+#   module_kind: route
+#   summary: User preferences API — per-user key/value store backed by a JSON file.
+#   owner: hmmm
+#   public_surface: setup_prefs_routes
+#   internal_surface: _load, _save, _load_for_user, _save_for_user
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: prefs_routes_boundaries
+#   summary: User preferences API — per-user key/value store backed by a JSON file.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: prefs_routes
+#   summary: User preferences API — per-user key/value store backed by a JSON file.
+#   exposes: setup_prefs_routes
+# === END CAPABILITIES ===
 """User preferences API — per-user key/value store backed by a JSON file."""
 import json
 import os
@@ -88,3 +136,19 @@ def setup_prefs_routes():
         return {"key": key, "value": prefs[key]}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 64:43
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 441:216
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 125:18
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: hardware
+#   module_name: hardware
+#   module_kind: service
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: classify_amd_gfx, detect_system
+#   internal_surface: _run, _group_gpus, _detect_nvidia, _detect_amd, _detect_apple_silicon, _read_file, _parse_meminfo, _get_ram_gb, _get_available_ram_gb, _get_cpu_name, _get_cpu_count, _powershell_exe, _detect_windows
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: hardware_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: hardware
+#   summary: hmmm
+#   exposes: classify_amd_gfx, detect_system
+# === END CAPABILITIES ===
 import os
 import platform
 import re
@@ -689,3 +737,19 @@ def detect_system(host="", ssh_port="", platform="", fresh=False):
     _remote_platform = None
     _cache_by_host[cache_key] = (now, result)
     return result
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 441:216
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 125:18
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

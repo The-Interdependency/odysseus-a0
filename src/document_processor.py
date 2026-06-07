@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 423:86
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 126:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: document_processor
+#   module_name: document_processor
+#   module_kind: hmmm
+#   summary: Document processing: PDF/OCR extraction, text file handling, image VL analysis, user content building.
+#   owner: hmmm
+#   public_surface: strip_pdf_content_marker, analyze_image_with_vl_result, analyze_image_with_vl, build_user_content
+#   internal_surface: _is_text_file, _process_text_file, _process_pdf, _truncate_inline, _fit_inline_attachment_text, _process_office_document, _load_vl_settings, _resolve_vl_model
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: document_processor_boundaries
+#   summary: Document processing: PDF/OCR extraction, text file handling, image VL analysis, user content building.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: document_processor
+#   summary: Document processing: PDF/OCR extraction, text file handling, image VL analysis, user content building.
+#   exposes: strip_pdf_content_marker, analyze_image_with_vl_result, analyze_image_with_vl, build_user_content
+# === END CAPABILITIES ===
 # src/document_processor.py
 """Document processing: PDF/OCR extraction, text file handling, image VL analysis, user content building."""
 
@@ -547,3 +595,19 @@ def build_user_content(
         return combined_text.strip()
 
     return content
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 423:86
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 126:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 300:80
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 96:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: seed_demo_emails
+#   module_name: seed_demo_emails
+#   module_kind: hmmm
+#   summary: Seed a throwaway, local-only mailbox with fake demo emails.
+#   owner: hmmm
+#   public_surface: build_dataset, main
+#   internal_surface: _connect, _tiny_pdf, _ics, _msg, _seed_cache, _clear_cache, _ensure_mailbox, _wipe
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: seed_demo_emails_boundaries
+#   summary: Seed a throwaway, local-only mailbox with fake demo emails.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: seed_demo_emails
+#   summary: Seed a throwaway, local-only mailbox with fake demo emails.
+#   exposes: build_dataset, main
+# === END CAPABILITIES ===
 """Seed a throwaway, local-only mailbox with fake demo emails.
 
 This populates the `demo@odysseus.local` Dovecot account (which has NO mbsync
@@ -392,3 +440,19 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 300:80
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 96:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

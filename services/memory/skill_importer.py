@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 228:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 109:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: skill_importer
+#   module_name: skill_importer
+#   module_kind: service
+#   summary: Import SKILL.md bundles from public GitHub (or skills.sh → GitHub) URLs.
+#   owner: hmmm
+#   public_surface: ResolvedSource, SkillImportError, parse_skill_source, fetch_skill_bundle, pick_skill_md, default_category_from_source
+#   internal_surface: _github_host, _assert_github_url, _safe_relpath, _is_text_file, _raw_url, _api_contents_url, _github_response_error, _fetch_bytes, _fetch_text, _list_github_dir
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: skill_importer_boundaries
+#   summary: Import SKILL.md bundles from public GitHub (or skills.sh → GitHub) URLs.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: skill_importer
+#   summary: Import SKILL.md bundles from public GitHub (or skills.sh → GitHub) URLs.
+#   exposes: ResolvedSource, SkillImportError, parse_skill_source, fetch_skill_bundle, pick_skill_md, default_category_from_source
+# === END CAPABILITIES ===
 """Import SKILL.md bundles from public GitHub (or skills.sh → GitHub) URLs."""
 from __future__ import annotations
 
@@ -281,3 +329,19 @@ def pick_skill_md(files: Dict[str, str]) -> Tuple[str, str]:
 
 def default_category_from_source(src: ResolvedSource) -> str:
     return "imported"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 228:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 109:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

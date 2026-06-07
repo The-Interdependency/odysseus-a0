@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 165:85
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 62:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: embeddings
+#   module_name: embeddings
+#   module_kind: hmmm
+#   summary: embeddings.py
+#   owner: hmmm
+#   public_surface: EmbeddingClient, FastEmbedClient, reset_http_embed_state, get_embedding_client
+#   internal_surface: _load_persisted_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: embeddings_boundaries
+#   summary: embeddings.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: embeddings
+#   summary: embeddings.py
+#   exposes: EmbeddingClient, FastEmbedClient, reset_http_embed_state, get_embedding_client
+# === END CAPABILITIES ===
 """
 embeddings.py
 
@@ -256,3 +304,19 @@ def get_embedding_client():
         logger.error(f"FastEmbed init failed: {e}")
 
     return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 165:85
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 62:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

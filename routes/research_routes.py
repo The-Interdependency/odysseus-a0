@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 516:121
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 27:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 240:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: research_routes
+#   module_name: research_routes
+#   module_kind: route
+#   summary: Research background task routes — /api/research/*.
+#   owner: hmmm
+#   public_surface: setup_research_routes
+#   internal_surface: _first_chat_model, _resolve_research_endpoint, _owned_enabled_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: research_routes_boundaries
+#   summary: Research background task routes — /api/research/*.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: research_routes
+#   summary: Research background task routes — /api/research/*.
+#   exposes: setup_research_routes
+# === END CAPABILITIES ===
 """Research background task routes — /api/research/*."""
 
 import asyncio
@@ -659,3 +707,19 @@ def setup_research_routes(research_handler, session_manager=None) -> APIRouter:
         }
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 516:121
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 27:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 240:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

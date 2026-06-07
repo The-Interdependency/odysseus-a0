@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 78:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 27:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: pairing
+#   module_name: pairing
+#   module_kind: hmmm
+#   summary: Shared pairing helpers for the companion bridge.
+#   owner: hmmm
+#   public_surface: default_port, lan_ip_candidates, find_admin_user, mint_token, pairing_payload, pairing_qr_png_data_uri
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: pairing_boundaries
+#   summary: Shared pairing helpers for the companion bridge.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: pairing
+#   summary: Shared pairing helpers for the companion bridge.
+#   exposes: default_port, lan_ip_candidates, find_admin_user, mint_token, pairing_payload, pairing_qr_png_data_uri
+# === END CAPABILITIES ===
 """Shared pairing helpers for the companion bridge.
 
 Token minting + LAN discovery + QR rendering, kept here as small, importable
@@ -124,3 +172,19 @@ def pairing_qr_png_data_uri(payload: dict) -> str | None:
         return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
     except Exception:
         return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 78:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 27:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

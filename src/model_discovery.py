@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 182:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 67:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: model_discovery
+#   module_name: model_discovery
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: discover_tailscale_hosts, ModelDiscovery
+#   internal_surface: _parse_tailscale_status, _first_tailscale_ipv4
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: model_discovery_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: model_discovery
+#   summary: hmmm
+#   exposes: discover_tailscale_hosts, ModelDiscovery
+# === END CAPABILITIES ===
 import subprocess
 import json
 import time
@@ -235,3 +283,19 @@ class ModelDiscovery:
             })
 
         return {"providers": providers}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 182:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 67:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

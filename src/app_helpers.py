@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 23:37
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 9:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: app_helpers
+#   module_name: app_helpers
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: read_if_exists, file_to_data_url, abs_join, inside_base_dir
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: app_helpers_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: app_helpers
+#   summary: hmmm
+#   exposes: read_if_exists, file_to_data_url, abs_join, inside_base_dir
+# === END CAPABILITIES ===
 # src/app_helpers.py
 import os
 import base64
@@ -30,3 +78,19 @@ def inside_base_dir(base_dir: str, path: str) -> bool:
         return os.path.commonpath([base, p]) == base
     except Exception:
         return False
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 23:37
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 9:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

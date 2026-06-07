@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 63:33
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: diagnostics_routes
+#   module_name: diagnostics_routes
+#   module_kind: route
+#   summary: Diagnostics routes — /api/db/stats, /api/rag/stats, /api/test/youtube, /api/test-research.
+#   owner: hmmm
+#   public_surface: setup_diagnostics_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: diagnostics_routes_boundaries
+#   summary: Diagnostics routes — /api/db/stats, /api/rag/stats, /api/test/youtube, /api/test-research.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: diagnostics_routes
+#   summary: Diagnostics routes — /api/db/stats, /api/rag/stats, /api/test/youtube, /api/test-research.
+#   exposes: setup_diagnostics_routes
+# === END CAPABILITIES ===
 """Diagnostics routes — /api/db/stats, /api/rag/stats, /api/test/youtube, /api/test-research."""
 
 import logging
@@ -74,3 +122,19 @@ def setup_diagnostics_routes(
             return {"status": "error", "error": str(e), "query": query}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 63:33
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

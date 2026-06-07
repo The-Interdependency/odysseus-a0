@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 164:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 94:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: setup
+#   module_name: setup
+#   module_kind: hmmm
+#   summary: Odysseus — first-time setup script.
+#   owner: hmmm
+#   public_surface: create_dirs, init_database, create_default_admin, create_env, check_deps, main
+#   internal_surface: _prompt_admin_credentials
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: setup_boundaries
+#   summary: Odysseus — first-time setup script.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: setup
+#   summary: Odysseus — first-time setup script.
+#   exposes: create_dirs, init_database, create_default_admin, create_env, check_deps, main
+# === END CAPABILITIES ===
 """Odysseus — first-time setup script.
 
 Creates data directories, initializes the database, and sets up an
@@ -219,3 +267,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 164:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 94:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

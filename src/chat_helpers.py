@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 226:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 58:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: chat_helpers
+#   module_name: chat_helpers
+#   module_kind: hmmm
+#   summary: URL extraction, message/upload validation, request parsing.
+#   owner: hmmm
+#   public_surface: extract_urls, is_vision_model, lmstudio_supports_vision, model_supports_vision, validate_message, validate_file_upload, coerce_message_and_session
+#   internal_surface: _is_local_host, _probe_lmstudio_models
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: chat_helpers_boundaries
+#   summary: URL extraction, message/upload validation, request parsing.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: chat_helpers
+#   summary: URL extraction, message/upload validation, request parsing.
+#   exposes: extract_urls, is_vision_model, lmstudio_supports_vision, model_supports_vision, validate_message, validate_file_upload, coerce_message_and_session
+# === END CAPABILITIES ===
 # src/chat_helpers.py
 """URL extraction, message/upload validation, request parsing."""
 
@@ -304,3 +352,19 @@ def coerce_message_and_session(req_json: dict | None, message: str | None,
                 "message": "Error processing request"
             }
         )
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 226:73
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 58:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 263:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 78:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: assistant_routes
+#   module_name: assistant_routes
+#   module_kind: route
+#   summary: Personal assistant routes — resolve the per-user singleton, read/write
+#   owner: hmmm
+#   public_surface: CheckInUpdate, AssistantSettingsUpdate, setup_assistant_routes
+#   internal_surface: _crew_to_dict, _task_to_checkin_dict
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: assistant_routes_boundaries
+#   summary: Personal assistant routes — resolve the per-user singleton, read/write
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: assistant_routes
+#   summary: Personal assistant routes — resolve the per-user singleton, read/write
+#   exposes: CheckInUpdate, AssistantSettingsUpdate, setup_assistant_routes
+# === END CAPABILITIES ===
 """Personal assistant routes — resolve the per-user singleton, read/write
 its settings, and list its scheduled check-in tasks.
 
@@ -323,3 +371,19 @@ def setup_assistant_routes(task_scheduler) -> APIRouter:
         return {"timezones": zones}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 263:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 78:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

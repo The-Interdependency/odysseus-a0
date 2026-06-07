@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 93:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: action_intents
+#   module_name: action_intents
+#   module_kind: hmmm
+#   summary: Lightweight routing hints for chat requests that need tools.
+#   owner: hmmm
+#   public_surface: ToolIntent, classify_tool_intent, message_needs_tools
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: action_intents_boundaries
+#   summary: Lightweight routing hints for chat requests that need tools.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: action_intents
+#   summary: Lightweight routing hints for chat requests that need tools.
+#   exposes: ToolIntent, classify_tool_intent, message_needs_tools
+# === END CAPABILITIES ===
 """Lightweight routing hints for chat requests that need tools.
 
 These patterns are intentionally conservative. They only promote plain chat
@@ -135,3 +183,19 @@ def message_needs_tools(text: str, patterns: Iterable[Pattern[str]] = _TOOL_INTE
     if patterns is _TOOL_INTENT_PATTERNS:
         return classify_tool_intent(text).needs_tools
     return any(pattern.search(text) for pattern in patterns)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 93:54
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

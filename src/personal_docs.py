@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 290:111
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 127:26
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: personal_docs
+#   module_name: personal_docs
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: extract_pdf_text, extract_office_text, PersonalDocsConfig, read_text_file, split_chunks, tokenize, load_personal_index, retrieve_personal_keyword, retrieve_personal, PersonalDocsManager
+#   internal_surface: _string_list
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: personal_docs_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: personal_docs
+#   summary: hmmm
+#   exposes: extract_pdf_text, extract_office_text, PersonalDocsConfig, read_text_file, split_chunks, tokenize, load_personal_index, retrieve_personal_keyword, retrieve_personal, PersonalDocsManager
+# === END CAPABILITIES ===
 # src/personal_docs.py
 import os
 import re
@@ -430,3 +478,19 @@ class PersonalDocsManager:
         
         logger.info(f"Indexing complete: {success_count} succeeded, {failure_count} failed")
         return {"success": success_count, "failed": failure_count}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 290:111
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 127:26
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

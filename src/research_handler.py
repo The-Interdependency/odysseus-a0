@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 731:144
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 227:30
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: research_handler
+#   module_name: research_handler
+#   module_kind: hmmm
+#   summary: Handler for research service integration with expandable UI support.
+#   owner: hmmm
+#   public_surface: ResearchHandler
+#   internal_surface: _bounded_int, _format_probe_failure, _research_json_path
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: research_handler_boundaries
+#   summary: Handler for research service integration with expandable UI support.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: research_handler
+#   summary: Handler for research service integration with expandable UI support.
+#   exposes: ResearchHandler
+# === END CAPABILITIES ===
 # src/research_handler.py
 """Handler for research service integration with expandable UI support.
 
@@ -947,3 +995,19 @@ Try the web search toggle for simpler queries, or fix the research engine for co
 - Search config endpoint: `/api/search/config`
 - Test basic search toggle with a simple query first
 """
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 731:144
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 22:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 227:30
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
