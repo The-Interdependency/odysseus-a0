@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 34:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tls_overrides
+#   module_name: tls_overrides
+#   module_kind: hmmm
+#   summary: Extended TLS trust store for private-CA LLM providers.
+#   owner: hmmm
+#   public_surface: llm_verify
+#   internal_surface: _build_ssl_context
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tls_overrides_boundaries
+#   summary: Extended TLS trust store for private-CA LLM providers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tls_overrides
+#   summary: Extended TLS trust store for private-CA LLM providers.
+#   exposes: llm_verify
+# === END CAPABILITIES ===
 """Extended TLS trust store for private-CA LLM providers.
 
 Some upstream LLM providers serve their API over TLS certificates that are
@@ -89,3 +137,19 @@ def llm_verify():
     LLM_CA_BUNDLE is set and loaded; otherwise True (httpx default — system
     / certifi bundle, verification fully on)."""
     return _SHARED_SSL_CONTEXT if _SHARED_SSL_CONTEXT is not None else True
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 34:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

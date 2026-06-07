@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 287:121
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 105:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: pdf_form_doc
+#   module_name: pdf_form_doc
+#   module_kind: hmmm
+#   summary: Bridge between extracted PDF form fields and the document editor.
+#   owner: hmmm
+#   public_surface: parse_markdown_annotations, sidecar_path, save_field_sidecar, load_field_sidecar, find_source_upload_id, render_plain_pdf_markdown, create_plain_pdf_document, parse_markdown_to_values, render_form_as_markdown, create_form_markdown_document
+#   internal_surface: _unescape_annotation_value, _encode_name, _decode_name, _checkbox_marker, _flatten, _format_field_bullet
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: pdf_form_doc_boundaries
+#   summary: Bridge between extracted PDF form fields and the document editor.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: pdf_form_doc
+#   summary: Bridge between extracted PDF form fields and the document editor.
+#   exposes: parse_markdown_annotations, sidecar_path, save_field_sidecar, load_field_sidecar, find_source_upload_id, render_plain_pdf_markdown, create_plain_pdf_document, parse_markdown_to_values, render_form_as_markdown, create_form_markdown_document
+# === END CAPABILITIES ===
 """Bridge between extracted PDF form fields and the document editor.
 
 Design: the user edits the form as readable markdown — labels as bullets,
@@ -439,3 +487,19 @@ def create_form_markdown_document(
         return None
     finally:
         db.close()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 287:121
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 105:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

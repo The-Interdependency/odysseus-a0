@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 299:107
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 96:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: add_hwfit_models
+#   module_name: add_hwfit_models
+#   module_kind: hmmm
+#   summary: add_hwfit_models.py — bulk-add Hugging Face models to the hwfit catalog
+#   owner: hmmm
+#   public_surface: main
+#   internal_surface: _parse_params, _params_from_config, _fetch_config_json, _base_model_tag, _quant_from_name, _arch_from_tags, _entry_from_modelinfo
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: add_hwfit_models_boundaries
+#   summary: add_hwfit_models.py — bulk-add Hugging Face models to the hwfit catalog
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: add_hwfit_models
+#   summary: add_hwfit_models.py — bulk-add Hugging Face models to the hwfit catalog
+#   exposes: main
+# === END CAPABILITIES ===
 """
 add_hwfit_models.py — bulk-add Hugging Face models to the hwfit catalog
 (services/hwfit/data/hf_models.json).
@@ -420,3 +468,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 299:107
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 96:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

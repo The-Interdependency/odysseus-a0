@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 113:71
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 53:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: document_actions
+#   module_name: document_actions
+#   module_kind: hmmm
+#   summary: document_actions.py
+#   owner: hmmm
+#   public_surface: run_document_tidy
+#   internal_surface: _norm_title, _content_fingerprint, _real_len
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: document_actions_boundaries
+#   summary: document_actions.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: document_actions
+#   summary: document_actions.py
+#   exposes: run_document_tidy
+# === END CAPABILITIES ===
 """
 document_actions.py
 
@@ -177,3 +225,19 @@ async def run_document_tidy(owner: str) -> str:
         return f"Removed {deleted} of {len(docs)}: {preview}{extra} · {kept} kept"
     finally:
         db.close()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 113:71
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 53:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

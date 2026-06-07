@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 453:181
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 104:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: fit
+#   module_name: fit
+#   module_kind: service
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: analyze_model, rank_models
+#   internal_surface: _lookup_bandwidth, _estimate_speed, _architecture_bonus, _quality_score, _speed_score, _fit_score, _context_score, _try_quant_at, _quant_bits, _native_quant, _version_key
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: fit_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: fit
+#   summary: hmmm
+#   exposes: analyze_model, rank_models
+# === END CAPABILITIES ===
 import re
 
 from services.hwfit.models import (
@@ -673,3 +721,19 @@ def rank_models(system, use_case=None, limit=50, search=None, sort="score", quan
     results.sort(key=sort_fn, reverse=True)
     results = results[:limit]
     return results
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 453:181
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 104:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

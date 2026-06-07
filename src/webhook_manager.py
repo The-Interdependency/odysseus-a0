@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 182:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 65:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: webhook_manager
+#   module_name: webhook_manager
+#   module_kind: hmmm
+#   summary: Outgoing webhook manager — fires HTTP POSTs when events happen.
+#   owner: hmmm
+#   public_surface: validate_webhook_url, validate_events, sanitize_error, WebhookManager
+#   internal_surface: _utcnow, _ip_is_private, _resolve_hostname_ips, _is_private_url
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: webhook_manager_boundaries
+#   summary: Outgoing webhook manager — fires HTTP POSTs when events happen.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: webhook_manager
+#   summary: Outgoing webhook manager — fires HTTP POSTs when events happen.
+#   exposes: validate_webhook_url, validate_events, sanitize_error, WebhookManager
+# === END CAPABILITIES ===
 """Outgoing webhook manager — fires HTTP POSTs when events happen."""
 
 import asyncio
@@ -243,3 +291,19 @@ class WebhookManager:
 
     async def close(self):
         await self._client.aclose()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 182:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 65:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

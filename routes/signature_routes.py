@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 121:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 57:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: signature_routes
+#   module_name: signature_routes
+#   module_kind: route
+#   summary: Signature routes — CRUD for the user's saved visual signatures.
+#   owner: hmmm
+#   public_surface: SignatureCreate, setup_signature_routes
+#   internal_surface: _normalize_signature_png, _signature_dimension, _to_dict
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: signature_routes_boundaries
+#   summary: Signature routes — CRUD for the user's saved visual signatures.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: signature_routes
+#   summary: Signature routes — CRUD for the user's saved visual signatures.
+#   exposes: SignatureCreate, setup_signature_routes
+# === END CAPABILITIES ===
 """Signature routes — CRUD for the user's saved visual signatures.
 
 Signatures are reusable image stamps (drawn once, applied to many things):
@@ -149,3 +197,19 @@ def setup_signature_routes() -> APIRouter:
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 121:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 57:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

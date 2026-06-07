@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 418:164
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 142:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: email_thread_parser
+#   module_name: email_thread_parser
+#   module_kind: hmmm
+#   summary: email_thread_parser.py
+#   owner: hmmm
+#   public_surface: parse_thread
+#   internal_surface: _extract_quote_meta, _strip_mashed_header, _normalize_body, _outlook_header_block_end, _parse_plaintext, _escape_to_html, _is_quote_container, _parse_html
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: email_thread_parser_boundaries
+#   summary: email_thread_parser.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: email_thread_parser
+#   summary: email_thread_parser.py
+#   exposes: parse_thread
+# === END CAPABILITIES ===
 """
 email_thread_parser.py
 
@@ -612,3 +660,19 @@ def parse_thread(body_html: str | None, body_text: str | None) -> list[dict[str,
     if isinstance(body_text, str) and body_text:
         return _parse_plaintext(body_text)
     return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 418:164
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 142:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

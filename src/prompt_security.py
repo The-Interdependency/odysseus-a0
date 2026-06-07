@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 30:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: prompt_security
+#   module_name: prompt_security
+#   module_kind: hmmm
+#   summary: Prompt-injection hardening helpers.
+#   owner: hmmm
+#   public_surface: untrusted_context_message
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: prompt_security_boundaries
+#   summary: Prompt-injection hardening helpers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: prompt_security
+#   summary: Prompt-injection hardening helpers.
+#   exposes: untrusted_context_message
+# === END CAPABILITIES ===
 """Prompt-injection hardening helpers."""
 
 from __future__ import annotations
@@ -37,3 +85,19 @@ def untrusted_context_message(label: str, content: Any) -> Dict[str, Any]:
         ),
         "metadata": {"trusted": False, "source": label},
     }
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 30:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 110:83
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 13:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tool_security
+#   module_name: tool_security
+#   module_kind: hmmm
+#   summary: Server-side tool safety policy.
+#   owner: hmmm
+#   public_surface: plan_mode_disabled_tools, is_public_blocked_tool, owner_is_admin_or_single_user, blocked_tools_for_owner
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tool_security_boundaries
+#   summary: Server-side tool safety policy.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tool_security
+#   summary: Server-side tool safety policy.
+#   exposes: plan_mode_disabled_tools, is_public_blocked_tool, owner_is_admin_or_single_user, blocked_tools_for_owner
+# === END CAPABILITIES ===
 """Server-side tool safety policy."""
 
 from __future__ import annotations
@@ -180,3 +228,19 @@ def blocked_tools_for_owner(owner: Optional[str]) -> Set[str]:
     if owner_is_admin_or_single_user(owner):
         return set()
     return set(NON_ADMIN_BLOCKED_TOOLS)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 110:83
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 13:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

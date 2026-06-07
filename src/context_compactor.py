@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 277:131
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 107:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: context_compactor
+#   module_name: context_compactor
+#   module_kind: hmmm
+#   summary: context_compactor.py
+#   owner: hmmm
+#   public_surface: trim_for_context, maybe_compact
+#   internal_surface: _content_as_text, _sanitize_tool_messages, _message_text_token_estimate, _truncate_text_to_token_budget, _truncate_tool_call_args, _truncate_message_to_token_budget, _update_session_history
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: context_compactor_boundaries
+#   summary: context_compactor.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: context_compactor
+#   summary: context_compactor.py
+#   exposes: trim_for_context, maybe_compact
+# === END CAPABILITIES ===
 """
 context_compactor.py
 
@@ -442,3 +490,19 @@ def _update_session_history(session, split_point: int, summary: str,
         if manager.replace_messages(session.id, new_history):
             return
     session.history = new_history
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 277:131
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 107:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 42:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 19:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: service
+#   module_name: service
+#   module_kind: service
+#   summary: Docs service — personal document RAG.
+#   owner: hmmm
+#   public_surface: DocChunk, IndexResult, DocsService
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: service_boundaries
+#   summary: Docs service — personal document RAG.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: service
+#   summary: Docs service — personal document RAG.
+#   exposes: DocChunk, IndexResult, DocsService
+# === END CAPABILITIES ===
 # services/docs/service.py
 """Docs service — personal document RAG."""
 
@@ -88,3 +136,19 @@ class DocsService:
     def rebuild_index(self) -> bool:
         """Rebuild the entire index."""
         return self.rag.rebuild_index()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 42:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 19:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

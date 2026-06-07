@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 94:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: user_time
+#   module_name: user_time
+#   module_kind: hmmm
+#   summary: Per-request user-local time helpers.
+#   owner: hmmm
+#   public_surface: set_user_tz_offset, get_user_tz_offset, set_user_tz_name, get_user_tz_name, clear_user_time_context, format_utc_offset, user_timezone, now_user_local, timezone_label, current_datetime_prompt
+#   internal_surface: _date_label, _clock_label
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: user_time_boundaries
+#   summary: Per-request user-local time helpers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: user_time
+#   summary: Per-request user-local time helpers.
+#   exposes: set_user_tz_offset, get_user_tz_offset, set_user_tz_name, get_user_tz_name, clear_user_time_context, format_utc_offset, user_timezone, now_user_local, timezone_label, current_datetime_prompt
+# === END CAPABILITIES ===
 """Per-request user-local time helpers.
 
 Chat routes set this context from browser headers. Prompt builders and tools
@@ -136,3 +184,19 @@ def current_datetime_prompt(now_utc: Optional[datetime] = None) -> str:
         "When scheduling a task with manage_tasks, scheduled_time is in UTC: "
         "convert the user's stated local time using the UTC offset above.\n\n"
     )
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 94:46
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:12
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 211:78
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 91:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: personal_routes
+#   module_name: personal_routes
+#   module_kind: route
+#   summary: Routes for personal documents management.
+#   owner: hmmm
+#   public_surface: setup_personal_routes
+#   internal_surface: _personal_upload_dir_for_owner, _unique_personal_upload_path
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: personal_routes_boundaries
+#   summary: Routes for personal documents management.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: personal_routes
+#   summary: Routes for personal documents management.
+#   exposes: setup_personal_routes
+# === END CAPABILITIES ===
 # routes/personal_routes.py
 """Routes for personal documents management."""
 import os
@@ -303,3 +351,19 @@ def setup_personal_routes(personal_docs_manager, rag_manager, rag_available):
             raise HTTPException(500, f"Failed to delete file: {str(e)}")
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 211:78
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 91:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

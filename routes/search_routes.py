@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 84:43
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 36:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: search_routes
+#   module_name: search_routes
+#   module_kind: route
+#   summary: Search routes — /api/search/config GET, /api/search POST.
+#   owner: hmmm
+#   public_surface: setup_search_routes
+#   internal_surface: _request_values
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: search_routes_boundaries
+#   summary: Search routes — /api/search/config GET, /api/search POST.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: search_routes
+#   summary: Search routes — /api/search/config GET, /api/search POST.
+#   exposes: setup_search_routes
+# === END CAPABILITIES ===
 """Search routes — /api/search/config GET, /api/search POST."""
 
 import logging
@@ -109,3 +157,19 @@ def setup_search_routes(config) -> APIRouter:
             return {"results": [], "provider": provider, "time": elapsed, "error": str(e)}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 84:43
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 36:6
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

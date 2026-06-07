@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 642:128
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 290:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: contacts_routes
+#   module_name: contacts_routes
+#   module_kind: route
+#   summary: contacts_routes.py
+#   owner: hmmm
+#   public_surface: setup_contacts_routes
+#   internal_surface: _load_settings, _save_settings, _get_carddav_config, _carddav_configured, _validate_carddav_url, _carddav_base_url, _normalize_contact, _load_local_contacts, _save_local_contacts, _vunesc, _parse_vcards, _vesc, _build_vcard, _abs_url, _fetch_via_report, _fetch_contacts, _resolve_resource_url, _create_contact, _vcard_url, _import_vcards, _import_csv_contacts, _contacts_to_vcf, _contacts_to_csv, _update_contact, _delete_contact
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: contacts_routes_boundaries
+#   summary: contacts_routes.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: contacts_routes
+#   summary: contacts_routes.py
+#   exposes: setup_contacts_routes
+# === END CAPABILITIES ===
 """
 contacts_routes.py
 
@@ -822,3 +870,19 @@ def setup_contacts_routes():
         return {"success": ok}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 642:128
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 21:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 290:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 853:151
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 30:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 349:31
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: shell_routes
+#   module_name: shell_routes
+#   module_kind: route
+#   summary: Shell routes — user-facing command execution endpoint.
+#   owner: hmmm
+#   public_surface: ShellExecRequest, setup_shell_routes
+#   internal_surface: _require_admin, _reject_cross_site, _ssh_base_argv, _venv_activate_prefix, _running_in_container, _docker_row_status, _pip_dist_name, _package_installed_from_probe, _package_status_note, _package_pip_update_status, _prepend_user_install_bins_to_path, _package_probe_script, _find_line_break, _create_shell, _exec_shell, _generate_pty, _pty_read, _generate_tmux, _generate_win_detached
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: shell_routes_boundaries
+#   summary: Shell routes — user-facing command execution endpoint.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: shell_routes
+#   summary: Shell routes — user-facing command execution endpoint.
+#   exposes: ShellExecRequest, setup_shell_routes
+# === END CAPABILITIES ===
 """Shell routes — user-facing command execution endpoint."""
 
 import asyncio
@@ -1103,3 +1151,19 @@ def setup_shell_routes() -> APIRouter:
         return {"ok": False, "error": err.decode("utf-8", errors="replace")[-400:]}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 853:151
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 30:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 349:31
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

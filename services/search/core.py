@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 362:86
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 159:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: core
+#   module_name: core
+#   module_kind: service
+#   summary: Core search orchestrators: searxng_search_results, comprehensive_web_search, config, cache invalidation.
+#   owner: hmmm
+#   public_surface: get_search_config, update_search_config, searxng_search_results, invalidate_search_cache, comprehensive_web_search
+#   internal_surface: _is_secret_key, _call_provider, _build_provider_chain
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: core_boundaries
+#   summary: Core search orchestrators: searxng_search_results, comprehensive_web_search, config, cache invalidation.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: core
+#   summary: Core search orchestrators: searxng_search_results, comprehensive_web_search, config, cache invalidation.
+#   exposes: get_search_config, update_search_config, searxng_search_results, invalidate_search_cache, comprehensive_web_search
+# === END CAPABILITIES ===
 """Core search orchestrators: searxng_search_results, comprehensive_web_search, config, cache invalidation."""
 
 import json
@@ -476,3 +524,19 @@ def comprehensive_web_search(
 
     result = "\n".join(output_parts)
     return (result, _source_list) if return_sources else result
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 362:86
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 159:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

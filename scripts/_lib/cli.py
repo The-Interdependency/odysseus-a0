@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 54:76
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 32:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: cli
+#   module_name: cli
+#   module_kind: hmmm
+#   summary: scripts/_lib/cli.py — shared scaffolding for the `odysseus-*` CLIs.
+#   owner: hmmm
+#   public_surface: quiet_logs, emit, fail, common_parser, run
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: cli_boundaries
+#   summary: scripts/_lib/cli.py — shared scaffolding for the `odysseus-*` CLIs.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: cli
+#   summary: scripts/_lib/cli.py — shared scaffolding for the `odysseus-*` CLIs.
+#   exposes: quiet_logs, emit, fail, common_parser, run
+# === END CAPABILITIES ===
 """scripts/_lib/cli.py — shared scaffolding for the `odysseus-*` CLIs.
 
 Each top-level CLI imports a few helpers from here so they don't
@@ -120,3 +168,19 @@ def run(parser: argparse.ArgumentParser, argv=None) -> int:
     except Exception as e:
         fail(str(e))
     return 0
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 54:76
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 32:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 131:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 48:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: agent_runs
+#   module_name: agent_runs
+#   module_kind: hmmm
+#   summary: Detached agent-run manager.
+#   owner: hmmm
+#   public_surface: is_active, get_status, start, subscribe, stop
+#   internal_surface: _Run, _publish, _schedule_evict, _drain
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: agent_runs_boundaries
+#   summary: Detached agent-run manager.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: agent_runs
+#   summary: Detached agent-run manager.
+#   exposes: is_active, get_status, start, subscribe, stop
+# === END CAPABILITIES ===
 """Detached agent-run manager.
 
 Keeps an agent/chat stream running server-side after the SSE client disconnects
@@ -199,3 +247,19 @@ def stop(session_id: str) -> bool:
         run.task.cancel()
         return True
     return False
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 131:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 48:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

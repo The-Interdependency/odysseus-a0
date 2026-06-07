@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 178:90
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 59:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: bg_jobs
+#   module_name: bg_jobs
+#   module_kind: hmmm
+#   summary: Background job execution for the agent's `bash` tool.
+#   owner: hmmm
+#   public_surface: launch, refresh, pending_followups, mark_followed_up, get, list_for_session, result_text
+#   internal_surface: _load, _save, _pid_alive, _read_output, _prune, _kill
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: bg_jobs_boundaries
+#   summary: Background job execution for the agent's `bash` tool.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: bg_jobs
+#   summary: Background job execution for the agent's `bash` tool.
+#   exposes: launch, refresh, pending_followups, mark_followed_up, get, list_for_session, result_text
+# === END CAPABILITIES ===
 """Background job execution for the agent's `bash` tool.
 
 Long commands (installs, ffmpeg, model downloads) should NOT block the chat
@@ -272,3 +320,19 @@ def result_text(rec: Dict[str, Any]) -> str:
     else:
         head = f"Background job finished with exit code {rec.get('exit_code')}."
     return f"{head}\nCommand: {rec.get('command')}\n\nOutput:\n{out or '(no output)'}"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 178:90
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 59:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

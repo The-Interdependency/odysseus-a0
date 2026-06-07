@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 78:56
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 28:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: event_bus
+#   module_name: event_bus
+#   module_kind: hmmm
+#   summary: event_bus.py
+#   owner: hmmm
+#   public_surface: set_task_scheduler, get_task_scheduler, fire_event
+#   internal_surface: _resolve_event_owner, _handle_event
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: event_bus_boundaries
+#   summary: event_bus.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: event_bus
+#   summary: event_bus.py
+#   exposes: set_task_scheduler, get_task_scheduler, fire_event
+# === END CAPABILITIES ===
 """
 event_bus.py
 
@@ -123,3 +171,19 @@ async def _handle_event(event_name: str, owner: Optional[str] = None):
         logger.exception(f"Error handling event '{event_name}'")
     finally:
         db.close()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 78:56
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 28:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

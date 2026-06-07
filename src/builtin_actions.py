@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1779:309
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 94:22
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 679:27
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: builtin_actions
+#   module_name: builtin_actions
+#   module_kind: hmmm
+#   summary: builtin_actions.py
+#   owner: hmmm
+#   public_surface: TaskNoop, TaskDeferred, action_tidy_sessions, action_tidy_documents, action_consolidate_memory, action_ssh_command, action_run_script, action_run_local, action_tidy_research, action_tidy_calendar, action_summarize_emails, action_draft_email_replies, action_classify_events, action_ping_events, action_extract_email_events, action_learn_sender_signatures, action_daily_brief, action_test_skills, action_audit_skills, action_ping_notes, action_check_email_urgency, action_cookbook_serve
+#   internal_surface: _run_subprocess, _result_has_work, _classify_event_heuristic
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: builtin_actions_boundaries
+#   summary: builtin_actions.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: builtin_actions
+#   summary: builtin_actions.py
+#   exposes: TaskNoop, TaskDeferred, action_tidy_sessions, action_tidy_documents, action_consolidate_memory, action_ssh_command, action_run_script, action_run_local, action_tidy_research, action_tidy_calendar, action_summarize_emails, action_draft_email_replies, action_classify_events, action_ping_events, action_extract_email_events, action_learn_sender_signatures, action_daily_brief, action_test_skills, action_audit_skills, action_ping_notes, action_check_email_urgency, action_cookbook_serve
+# === END CAPABILITIES ===
 """
 builtin_actions.py
 
@@ -2235,3 +2283,19 @@ BUILTIN_ACTION_INFO = {
     "audit_skills": "Audit unaudited skills after enough new skills are added: test, narrow metadata, self-edit/retry, optional teacher rewrite, tag duplicates/trivial skills, and publish/draft using the auto-approve threshold.",
     "check_email_urgency": "Scan unread emails hourly, tag urgent/reply-soon/newsletter/marketing/spam, and send a reminder when a new email needs a fast reply.",
 }
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1779:309
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 94:22
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 679:27
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

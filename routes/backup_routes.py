@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 115:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 68:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: backup_routes
+#   module_name: backup_routes
+#   module_kind: route
+#   summary: Backup routes — export/import user data (memories, presets, settings, skills, preferences).
+#   owner: hmmm
+#   public_surface: setup_backup_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: backup_routes_boundaries
+#   summary: Backup routes — export/import user data (memories, presets, settings, skills, preferences).
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: backup_routes
+#   summary: Backup routes — export/import user data (memories, presets, settings, skills, preferences).
+#   exposes: setup_backup_routes
+# === END CAPABILITIES ===
 """Backup routes — export/import user data (memories, presets, settings, skills, preferences)."""
 
 import json
@@ -160,3 +208,19 @@ def setup_backup_routes(memory_manager, preset_manager, skills_manager) -> APIRo
         return {"ok": True, "imported": imported, "message": f"Imported: {', '.join(imported)}"}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 115:53
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 68:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

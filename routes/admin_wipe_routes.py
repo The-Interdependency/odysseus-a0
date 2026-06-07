@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 128:58
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 62:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: admin_wipe_routes
+#   module_name: admin_wipe_routes
+#   module_kind: route
+#   summary: Admin Danger Zone — per-category wipes.
+#   owner: hmmm
+#   public_surface: setup_admin_wipe_routes
+#   internal_surface: _wipe_memory_files, _rmtree_quiet
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: admin_wipe_routes_boundaries
+#   summary: Admin Danger Zone — per-category wipes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: admin_wipe_routes
+#   summary: Admin Danger Zone — per-category wipes.
+#   exposes: setup_admin_wipe_routes
+# === END CAPABILITIES ===
 """Admin Danger Zone — per-category wipes.
 
 Each endpoint is admin-only and truncates exactly one domain so the
@@ -174,3 +222,19 @@ def setup_admin_wipe_routes(session_manager):
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 128:58
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 62:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

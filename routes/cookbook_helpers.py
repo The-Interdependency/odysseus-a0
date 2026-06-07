@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 688:219
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 192:34
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: cookbook_helpers
+#   module_name: cookbook_helpers
+#   module_kind: route
+#   summary: cookbook_helpers.py — validators + small helpers shared by the cookbook routes.
+#   owner: hmmm
+#   public_surface: ModelDownloadRequest, ServeRequest
+#   internal_surface: _git_bash_path, _validate_repo_id, _validate_serve_model_id, _validate_include, _validate_remote_host, _validate_token, _validate_local_dir, _validate_ssh_port, _validate_gpus, _shell_path, _local_tooling_path_export, _pip_install_no_cache, _pip_install_attempt, _pip_install_fallback_chain, _venv_safe_local_pip_install_cmd, _user_shell_path_bootstrap, _cached_model_scan_script, _ps_squote, _bash_squote, _ollama_bind_from_cmd, _check_serve_binary, _validate_serve_cmd, _append_serve_preflight_exit_lines, _append_vllm_linux_preflight_lines, _append_serve_exit_code_lines, _append_llama_cpp_linux_accel_build_lines, _llama_cpp_rebuild_cmd, _parse_serve_phase, _ssh, _safe_env_prefix, _ssh_ps, _diagnose_serve_output
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: cookbook_helpers_boundaries
+#   summary: cookbook_helpers.py — validators + small helpers shared by the cookbook routes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: cookbook_helpers
+#   summary: cookbook_helpers.py — validators + small helpers shared by the cookbook routes.
+#   exposes: ModelDownloadRequest, ServeRequest
+# === END CAPABILITIES ===
 """cookbook_helpers.py — validators + small helpers shared by the cookbook routes.
 Extracted from cookbook_routes.py; the routes module imports the symbols it needs."""
 
@@ -975,3 +1023,19 @@ def _diagnose_serve_output(text: str) -> dict | None:
             "suggestions": [{"label": "inspect traceback and retry with adjusted backend/settings", "op": "manual"}],
         }
     return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 688:219
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 192:34
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

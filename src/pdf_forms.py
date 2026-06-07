@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 278:113
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 86:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: pdf_forms
+#   module_name: pdf_forms
+#   module_kind: hmmm
+#   summary: PDF AcroForm field detection and extraction.
+#   owner: hmmm
+#   public_surface: has_form_fields, extract_fields, stamp_signatures, stamp_annotations, fill_fields
+#   internal_surface: _require_fitz, _widget_type_names, _infer_label, _widget_on_state
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: pdf_forms_boundaries
+#   summary: PDF AcroForm field detection and extraction.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: pdf_forms
+#   summary: PDF AcroForm field detection and extraction.
+#   exposes: has_form_fields, extract_fields, stamp_signatures, stamp_annotations, fill_fields
+# === END CAPABILITIES ===
 """PDF AcroForm field detection and extraction.
 
 Used to decide whether an uploaded PDF should be treated as a fillable form
@@ -399,3 +447,19 @@ def fill_fields(source_path: str, output_path: str, values: dict[str, Any]) -> i
     finally:
         doc.close()
     return updated
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 278:113
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 86:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

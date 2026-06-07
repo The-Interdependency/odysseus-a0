@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 155:94
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:9
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 43:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: platform_compat
+#   module_name: platform_compat
+#   module_kind: hmmm
+#   summary: Cross-platform OS compatibility helpers.
+#   owner: hmmm
+#   public_surface: safe_chmod, detached_popen_kwargs, pid_alive, kill_process_tree, git_bash_path, find_bash, has_bash, which_tool, run_script_argv
+#   internal_surface: _windows_bash_fallbacks, _is_windows_bash_stub
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: platform_compat_boundaries
+#   summary: Cross-platform OS compatibility helpers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: platform_compat
+#   summary: Cross-platform OS compatibility helpers.
+#   exposes: safe_chmod, detached_popen_kwargs, pid_alive, kill_process_tree, git_bash_path, find_bash, has_bash, which_tool, run_script_argv
+# === END CAPABILITIES ===
 """Cross-platform OS compatibility helpers.
 
 Odysseus began as a Linux/macOS/Docker-only app. This module centralizes the
@@ -257,3 +305,19 @@ def run_script_argv(script_path) -> List[str]:
         comspec = os.environ.get("ComSpec", "cmd.exe")
         return [comspec, "/c", str(script_path)]
     return ["sh", str(script_path)]
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 155:94
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:9
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 43:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

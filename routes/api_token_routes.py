@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 164:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 60:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: api_token_routes
+#   module_name: api_token_routes
+#   module_kind: route
+#   summary: API Token management routes — /api/tokens/*.
+#   owner: hmmm
+#   public_surface: setup_api_token_routes
+#   internal_surface: _normalize_scopes
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: api_token_routes_boundaries
+#   summary: API Token management routes — /api/tokens/*.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: api_token_routes
+#   summary: API Token management routes — /api/tokens/*.
+#   exposes: setup_api_token_routes
+# === END CAPABILITIES ===
 """API Token management routes — /api/tokens/*."""
 
 import secrets
@@ -186,3 +234,19 @@ def setup_api_token_routes() -> APIRouter:
         return {"status": "deleted"}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 164:34
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 60:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

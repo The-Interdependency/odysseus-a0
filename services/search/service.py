@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 56:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 14:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: service
+#   module_name: service
+#   module_kind: service
+#   summary: Search service — clean interface for web search.
+#   owner: hmmm
+#   public_surface: SearchResult, SearchResponse, SearchService
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: service_boundaries
+#   summary: Search service — clean interface for web search.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: service
+#   summary: Search service — clean interface for web search.
+#   exposes: SearchResult, SearchResponse, SearchService
+# === END CAPABILITIES ===
 # services/search/service.py
 """Search service — clean interface for web search."""
 
@@ -100,3 +148,19 @@ class SearchService:
     def get_config(self) -> Dict[str, Any]:
         """Get current search configuration."""
         return get_search_config()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 56:60
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 14:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

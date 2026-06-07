@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 503:87
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 151:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: providers
+#   module_name: providers
+#   module_kind: service
+#   summary: Search provider implementations: SearXNG, Brave, DuckDuckGo, Google PSE, Tavily, Serper.
+#   owner: hmmm
+#   public_surface: searxng_search_api, searxng_search, brave_search, duckduckgo_search, google_pse_search, tavily_search, serper_search
+#   internal_surface: _get_search_settings, _get_search_instance, _get_provider_key, _get_result_count, _get_safesearch_level, _safesearch_for, _brave_search_impl, _is_duckduckgo_host, _resolve_ddg_redirect
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: providers_boundaries
+#   summary: Search provider implementations: SearXNG, Brave, DuckDuckGo, Google PSE, Tavily, Serper.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: providers
+#   summary: Search provider implementations: SearXNG, Brave, DuckDuckGo, Google PSE, Tavily, Serper.
+#   exposes: searxng_search_api, searxng_search, brave_search, duckduckgo_search, google_pse_search, tavily_search, serper_search
+# === END CAPABILITIES ===
 """Search provider implementations: SearXNG, Brave, DuckDuckGo, Google PSE, Tavily, Serper."""
 
 import json
@@ -636,3 +684,19 @@ def serper_search(query: str, count: int = 10, time_filter: Optional[str] = None
 
     logger.info(f"Serper returned {len(results)} results")
     return results
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 503:87
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 151:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

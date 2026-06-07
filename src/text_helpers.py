@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 93:91
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 42:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: text_helpers
+#   module_name: text_helpers
+#   module_kind: hmmm
+#   summary: Text-cleanup helpers shared across LLM-output paths.
+#   owner: hmmm
+#   public_surface: normalize_thinking_markup, strip_think, strip_thinking
+#   internal_surface: _strip_reasoning_prose
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: text_helpers_boundaries
+#   summary: Text-cleanup helpers shared across LLM-output paths.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: text_helpers
+#   summary: Text-cleanup helpers shared across LLM-output paths.
+#   exposes: normalize_thinking_markup, strip_think, strip_thinking
+# === END CAPABILITIES ===
 """Text-cleanup helpers shared across LLM-output paths.
 
 Single source of truth for `<think>`-tag stripping, Qwen-style "Thinking
@@ -170,3 +218,19 @@ def strip_think(text: str, *, prose: bool = False, prompt_echo: bool = True) -> 
 # from `src.research_utils` working while delegating to the central impl.
 def strip_thinking(text: str) -> str:
     return strip_think(text or "", prose=False, prompt_echo=True)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 93:91
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 2:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 42:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

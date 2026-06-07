@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 109:36
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 50:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: request_models
+#   module_name: request_models
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: ChatRequest, SessionCreateRequest, MemoryAddRequest, MemoryUpdateRequest, PresetUpdateRequest, DirectoryRequest, ErrorResponse, UploadResponse, SessionResponse, MemoryResponse
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: request_models_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: request_models
+#   summary: hmmm
+#   exposes: ChatRequest, SessionCreateRequest, MemoryAddRequest, MemoryUpdateRequest, PresetUpdateRequest, DirectoryRequest, ErrorResponse, UploadResponse, SessionResponse, MemoryResponse
+# === END CAPABILITIES ===
 from pydantic import BaseModel, Field, field_validator
 from typing import Optional, List, Dict, Any
 from datetime import datetime
@@ -134,3 +182,19 @@ class MemoryResponse(BaseModel):
     source: str = Field(..., description="Memory source")
     timestamp: int = Field(..., description="Unix timestamp")
     session_id: Optional[str] = Field(default=None, description="Associated session")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 109:36
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 50:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

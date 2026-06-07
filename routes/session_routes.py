@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1021:178
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 45:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 416:32
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: session_routes
+#   module_name: session_routes
+#   module_kind: route
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: setup_session_routes
+#   internal_surface: _sanitize_export_filename, _public_model, _content_to_text, _message_role, _message_text, _message_metadata, _reject_compact_during_active_run, _verify_session_owner, _current_user_is_admin, _reject_raw_endpoint_url_for_non_admin, _persist_session_headers, _pick_endpoint_for_sort
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: session_routes_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: session_routes
+#   summary: hmmm
+#   exposes: setup_session_routes
+# === END CAPABILITIES ===
 # routes/session_routes.py
 import re
 import html
@@ -1266,3 +1314,19 @@ def setup_session_routes(session_manager: SessionManager, config: dict, webhook_
             return {"context_length": None}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1021:178
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 45:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 416:32
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

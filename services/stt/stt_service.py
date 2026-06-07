@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 151:57
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 47:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: stt_service
+#   module_name: stt_service
+#   module_kind: service
+#   summary: Multi-provider Speech-to-Text service — dispatches to local Whisper, OpenAI-compatible API, or browser.
+#   owner: hmmm
+#   public_surface: STTService, get_stt_service
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: stt_service_boundaries
+#   summary: Multi-provider Speech-to-Text service — dispatches to local Whisper, OpenAI-compatible API, or browser.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: stt_service
+#   summary: Multi-provider Speech-to-Text service — dispatches to local Whisper, OpenAI-compatible API, or browser.
+#   exposes: STTService, get_stt_service
+# === END CAPABILITIES ===
 # services/stt/stt_service.py
 """Multi-provider Speech-to-Text service — dispatches to local Whisper, OpenAI-compatible API, or browser."""
 
@@ -206,3 +254,19 @@ def get_stt_service() -> STTService:
     if _stt_service is None:
         _stt_service = STTService()
     return _stt_service
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 151:57
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 47:10
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 140:67
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 54:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: cookbook_serve_lifecycle
+#   module_name: cookbook_serve_lifecycle
+#   module_kind: hmmm
+#   summary: Cookbook serve lifecycle: kills scheduler-owned serves whose end-of-
+#   owner: hmmm
+#   public_surface: cookbook_serve_lifecycle_loop
+#   internal_surface: _internal_headers, _delete_endpoint_for_task, _stop_serve, _tick
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: cookbook_serve_lifecycle_boundaries
+#   summary: Cookbook serve lifecycle: kills scheduler-owned serves whose end-of-
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: cookbook_serve_lifecycle
+#   summary: Cookbook serve lifecycle: kills scheduler-owned serves whose end-of-
+#   exposes: cookbook_serve_lifecycle_loop
+# === END CAPABILITIES ===
 """Cookbook serve lifecycle: kills scheduler-owned serves whose end-of-
 window has passed.
 
@@ -191,3 +239,19 @@ async def cookbook_serve_lifecycle_loop() -> None:
         except Exception as e:
             logger.warning(f"cookbook_serve_lifecycle tick failed: {e}")
         await asyncio.sleep(60)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 140:67
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 54:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

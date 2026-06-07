@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 203:75
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 73:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: compare_routes
+#   module_name: compare_routes
+#   module_kind: route
+#   summary: Model A/B comparison routes.
+#   owner: hmmm
+#   public_surface: RecordVoteRequest, setup_compare_routes
+#   internal_surface: _owned_endpoint_by_url
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: compare_routes_boundaries
+#   summary: Model A/B comparison routes.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: compare_routes
+#   summary: Model A/B comparison routes.
+#   exposes: RecordVoteRequest, setup_compare_routes
+# === END CAPABILITIES ===
 # routes/compare_routes.py
 """Model A/B comparison routes."""
 import json
@@ -275,3 +323,19 @@ def setup_compare_routes(session_manager: SessionManager):
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 203:75
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 73:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 148:48
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 60:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: editor_draft_routes
+#   module_name: editor_draft_routes
+#   module_kind: route
+#   summary: Editor draft routes — persisted in-progress gallery-editor sessions.
+#   owner: hmmm
+#   public_surface: DraftCreate, DraftUpdate, setup_editor_draft_routes
+#   internal_surface: _owns, _summary, _load_payload
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: editor_draft_routes_boundaries
+#   summary: Editor draft routes — persisted in-progress gallery-editor sessions.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: editor_draft_routes
+#   summary: Editor draft routes — persisted in-progress gallery-editor sessions.
+#   exposes: DraftCreate, DraftUpdate, setup_editor_draft_routes
+# === END CAPABILITIES ===
 """Editor draft routes — persisted in-progress gallery-editor sessions.
 
 The gallery editor (image canvas) lets users layer edits on top of a
@@ -186,3 +234,19 @@ def setup_editor_draft_routes() -> APIRouter:
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 148:48
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 60:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

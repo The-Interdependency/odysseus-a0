@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 391:77
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 117:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: integrations
+#   module_name: integrations
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: mask_integration_secret, load_integrations, save_integrations, get_integration, add_integration, update_integration, delete_integration, execute_api_call, get_integrations_prompt, migrate_from_settings
+#   internal_surface: _ensure_data_dir, _encrypt_integration_secrets, _decrypt_integration_secrets, _has_plaintext_api_key, _strip_html_tags, _find_integration
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: integrations_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: integrations
+#   summary: hmmm
+#   exposes: mask_integration_secret, load_integrations, save_integrations, get_integration, add_integration, update_integration, delete_integration, execute_api_call, get_integrations_prompt, migrate_from_settings
+# === END CAPABILITIES ===
 import json
 import os
 import uuid
@@ -507,3 +555,19 @@ def migrate_from_settings() -> None:
         json.dump(settings, f, indent=2)
 
     log.info("Migrated Miniflux integration from settings.json")
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 391:77
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 117:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

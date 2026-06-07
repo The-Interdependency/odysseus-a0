@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 20:57
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 6:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: context_budget
+#   module_name: context_budget
+#   module_kind: hmmm
+#   summary: Adaptive input-token budget for the agent loop (1170).
+#   owner: hmmm
+#   public_surface: compute_input_token_budget
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: context_budget_boundaries
+#   summary: Adaptive input-token budget for the agent loop (1170).
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: context_budget
+#   summary: Adaptive input-token budget for the agent loop (1170).
+#   exposes: compute_input_token_budget
+# === END CAPABILITIES ===
 """Adaptive input-token budget for the agent loop (#1170).
 
 The agent soft-trims its input context to ``agent_input_token_budget`` (default
@@ -53,3 +101,19 @@ def compute_input_token_budget(
         return max(1, min(scaled, hard_max))
 
     return configured if configured > 0 else default
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 20:57
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 6:1
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

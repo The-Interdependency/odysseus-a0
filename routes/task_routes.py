@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 958:120
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 33:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 331:35
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: task_routes
+#   module_name: task_routes
+#   module_kind: route
+#   summary: CRUD routes for scheduled tasks.
+#   owner: hmmm
+#   public_surface: TaskCreate, TaskUpdate, setup_task_routes
+#   internal_surface: _maybe_cascade_calendar_event, _display_task_name, _task_to_dict, _run_to_dict, _run_research_id, _resolve_run_endpoint
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: task_routes_boundaries
+#   summary: CRUD routes for scheduled tasks.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: task_routes
+#   summary: CRUD routes for scheduled tasks.
+#   exposes: TaskCreate, TaskUpdate, setup_task_routes
+# === END CAPABILITIES ===
 """CRUD routes for scheduled tasks."""
 
 import json
@@ -1123,3 +1171,19 @@ def setup_task_routes(task_scheduler) -> APIRouter:
             return {"success": False, "message": str(e)}
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 958:120
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 33:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 331:35
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

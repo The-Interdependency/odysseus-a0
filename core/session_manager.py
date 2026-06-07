@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 455:142
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 183:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: session_manager
+#   module_name: session_manager
+#   module_kind: hmmm
+#   summary: Session management — all session business logic and DB operations.
+#   owner: hmmm
+#   public_surface: SessionManager
+#   internal_surface: _message_timestamp_iso, _parse_msg_content
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: session_manager_boundaries
+#   summary: Session management — all session business logic and DB operations.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: session_manager
+#   summary: Session management — all session business logic and DB operations.
+#   exposes: SessionManager
+# === END CAPABILITIES ===
 # core/session_manager.py
 """
 Session management — all session business logic and DB operations.
@@ -651,3 +699,19 @@ class SessionManager:
             db.close()
 
         return stats
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 455:142
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 183:23
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

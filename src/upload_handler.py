@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 481:127
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 179:25
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: upload_handler
+#   module_name: upload_handler
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: secure_filename, is_valid_upload_id, count_recent_uploads, UploadHandler
+#   internal_surface: _build_upload_id
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: upload_handler_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: upload_handler
+#   summary: hmmm
+#   exposes: secure_filename, is_valid_upload_id, count_recent_uploads, UploadHandler
+# === END CAPABILITIES ===
 # src/upload_handler.py
 import os
 import re
@@ -662,3 +710,19 @@ class UploadHandler:
         
         logger.info(f"File uploaded successfully: {original_filename} ({file_size} bytes)")
         return file_metadata
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 481:127
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 17:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 179:25
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

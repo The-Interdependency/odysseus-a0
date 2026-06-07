@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1908:536
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 37:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 497:20
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: agent_loop
+#   module_name: agent_loop
+#   module_kind: hmmm
+#   summary: agent_loop.py
+#   owner: hmmm
+#   public_surface: get_builtin_overrides, build_active_plan_note, stream_agent_loop
+#   internal_surface: _load_mcp_disabled_map, _section_text, _assemble_prompt, _is_ollama_openai_compat_url, _endpoint_lookup_keys, _detect_admin_intent, _extract_last_user_message, _recent_context_for_retrieval, _build_system_prompt, _build_base_prompt, _resolve_tool_blocks, _append_tool_results, _compute_final_metrics, _build_actions_snapshot, _run_verifier_subagent, _empty_response_fallback
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: agent_loop_boundaries
+#   summary: agent_loop.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: agent_loop
+#   summary: agent_loop.py
+#   exposes: get_builtin_overrides, build_active_plan_note, stream_agent_loop
+# === END CAPABILITIES ===
 """
 agent_loop.py
 
@@ -2584,3 +2632,19 @@ async def stream_agent_loop(
             logger.warning(f"teacher escalation hook failed: {_esc_err}", exc_info=True)
 
     yield "data: [DONE]\n\n"
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1908:536
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 37:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 497:20
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

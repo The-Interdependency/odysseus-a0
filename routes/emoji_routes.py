@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 74:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: emoji_routes
+#   module_name: emoji_routes
+#   module_kind: route
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: setup_emoji_routes
+#   internal_surface: _is_safe_svg
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: emoji_routes_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: emoji_routes
+#   summary: hmmm
+#   exposes: setup_emoji_routes
+# === END CAPABILITIES ===
 # routes/emoji_routes.py
 # Same-origin emoji SVG proxy. The frontend rewrites emoji in chat to a
 #   <span class="emoji" style="--em:url('/api/emoji/<codepoints>.svg')">
@@ -105,3 +153,19 @@ def setup_emoji_routes() -> APIRouter:
         return _blank()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 74:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

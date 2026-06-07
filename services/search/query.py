@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 100:51
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 49:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: query
+#   module_name: query
+#   module_kind: service
+#   summary: Query enhancement, entity extraction, and cache duration helpers.
+#   owner: hmmm
+#   public_surface: enhance_query, build_enhanced_query
+#   internal_surface: _detect_question_type, _extract_entities, _split_multi_part, _extract_site_filter, _boost_entities_in_query, _is_news_query, _cache_duration_for_query
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: query_boundaries
+#   summary: Query enhancement, entity extraction, and cache duration helpers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: query
+#   summary: Query enhancement, entity extraction, and cache duration helpers.
+#   exposes: enhance_query, build_enhanced_query
+# === END CAPABILITIES ===
 """Query enhancement, entity extraction, and cache duration helpers."""
 
 import re
@@ -141,3 +189,19 @@ def _cache_duration_for_query(query: str) -> timedelta:
     if _is_news_query(query):
         return timedelta(minutes=30)
     return timedelta(hours=24)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 100:51
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 49:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

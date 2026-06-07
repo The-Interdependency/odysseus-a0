@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 33:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: markitdown_runtime
+#   module_name: markitdown_runtime
+#   module_kind: hmmm
+#   summary: Helpers for the optional markitdown document-extraction dependency.
+#   owner: hmmm
+#   public_surface: is_markitdown_format, load_markitdown, convert_to_markdown
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: markitdown_runtime_boundaries
+#   summary: Helpers for the optional markitdown document-extraction dependency.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: markitdown_runtime
+#   summary: Helpers for the optional markitdown document-extraction dependency.
+#   exposes: is_markitdown_format, load_markitdown, convert_to_markdown
+# === END CAPABILITIES ===
 """Helpers for the optional markitdown document-extraction dependency.
 
 markitdown (MIT, Microsoft) converts Office/EPUB documents to Markdown, which is
@@ -60,3 +108,19 @@ def convert_to_markdown(path: str) -> str | None:
     except Exception as e:
         logger.warning("markitdown failed to convert %s: %s", path, e)
         return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 33:49
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 11:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 92:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 32:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: analytics
+#   module_name: analytics
+#   module_kind: service
+#   summary: Search analytics, metrics tracking, and exception hierarchy.
+#   owner: hmmm
+#   public_surface: SearchEngineError, NetworkError, ParseError, RateLimitError, get_search_stats
+#   internal_surface: _default_analytics, _load_analytics, _save_analytics, _record_query
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: analytics_boundaries
+#   summary: Search analytics, metrics tracking, and exception hierarchy.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: analytics
+#   summary: Search analytics, metrics tracking, and exception hierarchy.
+#   exposes: SearchEngineError, NetworkError, ParseError, RateLimitError, get_search_stats
+# === END CAPABILITIES ===
 """Search analytics, metrics tracking, and exception hierarchy."""
 
 import json
@@ -138,3 +186,19 @@ def get_search_stats() -> Dict[str, Any]:
         "runtime_cache_hits": cache_metrics["hits"],
         "runtime_cache_misses": cache_metrics["misses"],
     }
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 92:52
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 32:9
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

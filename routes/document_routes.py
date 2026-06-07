@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1354:213
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 76:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 589:27
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: document_routes
+#   module_name: document_routes
+#   module_kind: route
+#   summary: Document routes — CRUD for living documents with version history.
+#   owner: hmmm
+#   public_surface: setup_document_routes
+#   internal_surface: _aggregate_language_facets
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: document_routes_boundaries
+#   summary: Document routes — CRUD for living documents with version history.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: document_routes
+#   summary: Document routes — CRUD for living documents with version history.
+#   exposes: setup_document_routes
+# === END CAPABILITIES ===
 """Document routes — CRUD for living documents with version history."""
 
 import uuid
@@ -1685,3 +1733,19 @@ def setup_document_routes(session_manager, upload_handler=None) -> APIRouter:
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1354:213
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 76:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 589:27
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

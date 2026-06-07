@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 533:87
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 23:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 249:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: history_routes
+#   module_name: history_routes
+#   module_kind: route
+#   summary: History routes — session history, truncation, fork, conversation topics.
+#   owner: hmmm
+#   public_surface: setup_history_routes
+#   internal_surface: _merge_continue_rows_to_delete
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: history_routes_boundaries
+#   summary: History routes — session history, truncation, fork, conversation topics.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: history_routes
+#   summary: History routes — session history, truncation, fork, conversation topics.
+#   exposes: setup_history_routes
+# === END CAPABILITIES ===
 """History routes — session history, truncation, fork, conversation topics."""
 
 import json
@@ -652,3 +700,19 @@ def setup_history_routes(session_manager) -> APIRouter:
             raise HTTPException(500, str(e))
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 533:87
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 23:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 249:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

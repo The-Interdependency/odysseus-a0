@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 129:63
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 52:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: mcp_oauth
+#   module_name: mcp_oauth
+#   module_kind: hmmm
+#   summary: mcp_oauth.py — generic OAuth for remote (Streamable HTTP) MCP servers.
+#   owner: hmmm
+#   public_surface: register_pending, resolve_pending, pop_auth_url, clear_auth_url, DbTokenStorage, build_provider
+#   internal_surface: _prune_stale, _discard_pending
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: mcp_oauth_boundaries
+#   summary: mcp_oauth.py — generic OAuth for remote (Streamable HTTP) MCP servers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: mcp_oauth
+#   summary: mcp_oauth.py — generic OAuth for remote (Streamable HTTP) MCP servers.
+#   exposes: register_pending, resolve_pending, pop_auth_url, clear_auth_url, DbTokenStorage, build_provider
+# === END CAPABILITIES ===
 """mcp_oauth.py — generic OAuth for remote (Streamable HTTP) MCP servers.
 
 Bridges the mcp SDK's OAuthClientProvider (RFC 9728 discovery, Dynamic Client
@@ -191,3 +239,19 @@ def build_provider(server_id: str, url: str, on_redirect=None):
         redirect_handler=redirect_handler,
         callback_handler=callback_handler,
     )
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 129:63
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 14:6
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 52:17
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

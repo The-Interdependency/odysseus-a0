@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 376:103
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 115:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: rag_vector
+#   module_name: rag_vector
+#   module_kind: hmmm
+#   summary: rag_vector.py
+#   owner: hmmm
+#   public_surface: VectorRAG
+#   internal_surface: _generate_doc_id
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: rag_vector_boundaries
+#   summary: rag_vector.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: rag_vector
+#   summary: rag_vector.py
+#   exposes: VectorRAG
+# === END CAPABILITIES ===
 """
 rag_vector.py
 
@@ -524,3 +572,19 @@ class VectorRAG:
 
     def retrieve(self, query: str, k: int = 5) -> List[str]:
         return [r['document'] for r in self.search(query, k)]
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 376:103
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 11:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 115:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 231:76
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 77:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: chat_handler
+#   module_name: chat_handler
+#   module_kind: hmmm
+#   summary: Handler for chat endpoint operations.
+#   owner: hmmm
+#   public_surface: ChatHandler
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: chat_handler_boundaries
+#   summary: Handler for chat endpoint operations.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: chat_handler
+#   summary: Handler for chat endpoint operations.
+#   exposes: ChatHandler
+# === END CAPABILITIES ===
 # src/chat_handler.py
 """Handler for chat endpoint operations."""
 import os
@@ -307,3 +355,19 @@ class ChatHandler:
             self.session_manager.save_sessions()
             return f"Saved to memory: {memory_text}"
         return None
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 231:76
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 77:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 833:160
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 35:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 360:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: diffusion_server
+#   module_name: diffusion_server
+#   module_kind: hmmm
+#   summary: Minimal OpenAI-compatible image generation API server using diffusers.
+#   owner: hmmm
+#   public_surface: lifespan, ImageRequest, load_model, list_models, generate_image, InpaintRequest, inpaint_image, HarmonizeRequest, harmonize_image, health
+#   internal_surface: _fix_meta_tensors, _get_inpaint_pipe, _rgb_to_lalphabeta, _lalphabeta_to_rgb, _reinhard_color_transfer, _decode_mask_b64, _legacy_whole_image_harmonize
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: diffusion_server_boundaries
+#   summary: Minimal OpenAI-compatible image generation API server using diffusers.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: diffusion_server
+#   summary: Minimal OpenAI-compatible image generation API server using diffusers.
+#   exposes: lifespan, ImageRequest, load_model, list_models, generate_image, InpaintRequest, inpaint_image, HarmonizeRequest, harmonize_image, health
+# === END CAPABILITIES ===
 """Minimal OpenAI-compatible image generation API server using diffusers.
 
 Serves /v1/images/generations and /v1/models for compatibility with
@@ -1093,3 +1141,19 @@ if __name__ == "__main__":
 
     app.state.model_path = _args.model
     uvicorn.run(app, host=_args.host, port=_args.port)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 833:160
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 35:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 360:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 3512:559
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 113:45
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1387:75
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tool_implementations
+#   module_name: tool_implementations
+#   module_kind: hmmm
+#   summary: tool_implementations.py
+#   owner: hmmm
+#   public_surface: get_mcp_manager, set_active_document, set_active_model, get_active_document, clear_active_document, do_create_document, do_update_document, parse_edit_blocks, do_edit_document, parse_suggest_blocks, do_suggest_document, do_search_chats, do_manage_skills, do_manage_tasks, do_manage_endpoints, do_manage_mcp, do_manage_webhooks, do_manage_tokens, do_manage_documents, do_manage_settings, do_api_call, do_manage_notes, do_manage_calendar, do_app_api, do_download_model, do_serve_model, do_list_served_models, do_stop_served_model, do_tail_serve_output, do_list_downloads, do_cancel_download, do_search_hf_models, do_adopt_served_model, do_list_cookbook_servers, do_list_serve_presets, do_serve_preset, do_list_cached_models, do_edit_image, do_manage_research, do_trigger_research, do_resolve_contact, do_manage_contact, do_vault_search, do_vault_get, do_vault_unlock
+#   internal_surface: _truncate, _parse_tool_args, _owned_document_query, _get_owned_document, _most_recent_owned_document, _sniff_doc_language, _looks_like_email_document, _coerce_email_document_content, _skill_dump, _internal_headers, _cookbook_servers, _resolve_cookbook_host, _cookbook_env_for_host, _cookbook_register_task, _cookbook_apply_retry_suggestion, _scan_running_model_processes, _cookbook_kill_session, _load_vault_config, _run_bw
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tool_implementations_boundaries
+#   summary: tool_implementations.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tool_implementations
+#   summary: tool_implementations.py
+#   exposes: get_mcp_manager, set_active_document, set_active_model, get_active_document, clear_active_document, do_create_document, do_update_document, parse_edit_blocks, do_edit_document, parse_suggest_blocks, do_suggest_document, do_search_chats, do_manage_skills, do_manage_tasks, do_manage_endpoints, do_manage_mcp, do_manage_webhooks, do_manage_tokens, do_manage_documents, do_manage_settings, do_api_call, do_manage_notes, do_manage_calendar, do_app_api, do_download_model, do_serve_model, do_list_served_models, do_stop_served_model, do_tail_serve_output, do_list_downloads, do_cancel_download, do_search_hf_models, do_adopt_served_model, do_list_cookbook_servers, do_list_serve_presets, do_serve_preset, do_list_cached_models, do_edit_image, do_manage_research, do_trigger_research, do_resolve_contact, do_manage_contact, do_vault_search, do_vault_get, do_vault_unlock
+# === END CAPABILITIES ===
 """
 tool_implementations.py
 
@@ -4429,3 +4477,19 @@ async def do_vault_unlock(content: str, owner: Optional[str] = None) -> Dict:
         pass
 
     return {"output": "Vault unlocked. Session saved.", "exit_code": 0}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 3512:559
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 113:45
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 1387:75
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

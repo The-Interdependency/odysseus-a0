@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 37:39
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 16:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: cache
+#   module_name: cache
+#   module_kind: service
+#   summary: Search and content caching with LRU eviction.
+#   owner: hmmm
+#   public_surface: generate_cache_key, cleanup_cache
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: cache_boundaries
+#   summary: Search and content caching with LRU eviction.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: cache
+#   summary: Search and content caching with LRU eviction.
+#   exposes: generate_cache_key, cleanup_cache
+# === END CAPABILITIES ===
 """Search and content caching with LRU eviction."""
 
 import hashlib
@@ -55,3 +103,19 @@ def cleanup_cache(cache_dir: Path, cache_index: Dict[str, datetime], max_age: ti
             cache_file = cache_dir / f"{key}.cache"
             cache_file.unlink(missing_ok=True)
             cache_metrics["evictions"] += 1
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 37:39
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 5:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 16:2
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

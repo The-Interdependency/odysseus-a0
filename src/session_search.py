@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 282:56
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 82:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: session_search
+#   module_name: session_search
+#   module_kind: hmmm
+#   summary: Shared session transcript search for UI and agent tools.
+#   owner: hmmm
+#   public_surface: SessionSearchResult, search_session_messages
+#   internal_surface: _iso, _message_to_context, _escape_like, _snippet, _sanitize_fts_query, _is_sqlite_session, _has_fts_table, _owner_filter, _context_for_message, _rows_to_results, _search_like, _search_fts
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: session_search_boundaries
+#   summary: Shared session transcript search for UI and agent tools.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: session_search
+#   summary: Shared session transcript search for UI and agent tools.
+#   exposes: SessionSearchResult, search_session_messages
+# === END CAPABILITIES ===
 """Shared session transcript search for UI and agent tools."""
 
 from __future__ import annotations
@@ -353,3 +401,19 @@ def search_session_messages(
     finally:
         if owns_db:
             db.close()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 282:56
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 82:15
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

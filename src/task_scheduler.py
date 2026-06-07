@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1816:335
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 77:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 627:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: task_scheduler
+#   module_name: task_scheduler
+#   module_kind: hmmm
+#   summary: Background scheduler for ScheduledTask execution.
+#   owner: hmmm
+#   public_surface: compute_next_run, TaskScheduler
+#   internal_surface: _utcnow, _cached, _resolve_task_timezone, _digest_windows
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: task_scheduler_boundaries
+#   summary: Background scheduler for ScheduledTask execution.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: task_scheduler
+#   summary: Background scheduler for ScheduledTask execution.
+#   exposes: compute_next_run, TaskScheduler
+# === END CAPABILITIES ===
 """Background scheduler for ScheduledTask execution."""
 
 import asyncio
@@ -2284,3 +2332,19 @@ class TaskScheduler:
                 pass
         finally:
             db.close()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1816:335
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 77:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 627:40
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

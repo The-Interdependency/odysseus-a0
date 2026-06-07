@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 82:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 6:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: agent_tools
+#   module_name: agent_tools
+#   module_kind: hmmm
+#   summary: agent_tools.py — Facade module.
+#   owner: hmmm
+#   public_surface: set_mcp_manager, get_mcp_manager
+#   internal_surface: _truncate
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: agent_tools_boundaries
+#   summary: agent_tools.py — Facade module.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: agent_tools
+#   summary: agent_tools.py — Facade module.
+#   exposes: set_mcp_manager, get_mcp_manager
+# === END CAPABILITIES ===
 """
 agent_tools.py — Facade module.
 
@@ -139,3 +187,19 @@ from src.tool_implementations import (  # noqa: E402, F401
     do_manage_settings,
     do_api_call,
 )
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 82:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 6:3
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

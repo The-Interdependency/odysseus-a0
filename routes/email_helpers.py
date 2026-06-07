@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 938:406
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 39:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 364:39
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: email_helpers
+#   module_name: email_helpers
+#   module_kind: route
+#   summary: email_helpers.py
+#   owner: hmmm
+#   public_surface: require_owner, require_user, attachment_extract_dir, SendEmailRequest, ExtractStyleRequest
+#   internal_surface: _smtp_security_mode, _send_smtp_message, _strip_think, _extract_reply, _apply_email_style_mechanics, _require_auth, _assert_owns_account, _q, _attach_compose_uploads, _cleanup_compose_uploads, _email_cache_owner_clause, _ensure_owner_scoped_email_cache_table, _init_scheduled_db, _load_settings, _save_settings, _get_email_config, _list_email_accounts, _coerce_imap_timeout_seconds, _open_imap_connection, _imap_connect, _imap, _decode_header, _detect_sent_folder, _detect_drafts_folder, _detect_spam_folder, _imap_move, _extract_attachment_text, _list_attachments_from_msg, _extract_attachment_to_disk, _extract_html, _extract_text, _fetch_sender_thread_context, _pre_retrieve_context
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: email_helpers_boundaries
+#   summary: email_helpers.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: email_helpers
+#   summary: email_helpers.py
+#   exposes: require_owner, require_user, attachment_extract_dir, SendEmailRequest, ExtractStyleRequest
+# === END CAPABILITIES ===
 """
 email_helpers.py
 
@@ -1443,3 +1491,19 @@ class SendEmailRequest(BaseModel):
 
 class ExtractStyleRequest(BaseModel):
     sample_count: Optional[int] = 20
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 938:406
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 39:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 364:39
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

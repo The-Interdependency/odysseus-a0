@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1184:266
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 27:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 403:24
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tool_execution
+#   module_name: tool_execution
+#   module_kind: hmmm
+#   summary: tool_execution.py
+#   owner: hmmm
+#   public_surface: get_mcp_manager, execute_tool_block, format_tool_result
+#   internal_surface: _unified_diff, _do_edit_file, _is_sensitive_path, _tool_path_roots, _resolve_tool_path, _resolve_tool_path_in_workspace, _resolve_search_root, _truncate, _run_subprocess_streaming, _owner_is_admin, _parse_generate_image, _parse_manage_memory, _parse_write_file, _build_mcp_args, _call_mcp_tool, _promote_image_fields, _split_bg_marker, _direct_fallback
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tool_execution_boundaries
+#   summary: tool_execution.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tool_execution
+#   summary: tool_execution.py
+#   exposes: get_mcp_manager, execute_tool_block, format_tool_result
+# === END CAPABILITIES ===
 """
 tool_execution.py
 
@@ -1548,3 +1596,19 @@ def format_tool_result(description: str, result: Dict) -> str:
             pass
 
     return "\n".join(parts)
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1184:266
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 27:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 403:24
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

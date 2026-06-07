@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 74:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: service
+#   module_name: service
+#   module_kind: service
+#   summary: Memory service — persistent memory storage and retrieval.
+#   owner: hmmm
+#   public_surface: Memory, MemorySearchResult, MemoryService
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: service_boundaries
+#   summary: Memory service — persistent memory storage and retrieval.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: service
+#   summary: Memory service — persistent memory storage and retrieval.
+#   exposes: Memory, MemorySearchResult, MemoryService
+# === END CAPABILITIES ===
 # services/memory/service.py
 """Memory service — persistent memory storage and retrieval."""
 
@@ -123,3 +171,19 @@ class MemoryService:
         if self.vector_store and self.vector_store.healthy:
             self.vector_store.remove(memory_id)
         return True
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 74:61
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:3
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 31:11
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

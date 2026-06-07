@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1462:266
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 67:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 710:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: gallery_routes
+#   module_name: gallery_routes
+#   module_kind: route
+#   summary: Gallery routes — browsable library for photos and AI-generated images.
+#   owner: hmmm
+#   public_surface: setup_gallery_routes
+#   internal_surface: _sanitize_gallery_filename, _gallery_image_path
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: gallery_routes_boundaries
+#   summary: Gallery routes — browsable library for photos and AI-generated images.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: gallery_routes
+#   summary: Gallery routes — browsable library for photos and AI-generated images.
+#   exposes: setup_gallery_routes
+# === END CAPABILITIES ===
 """Gallery routes — browsable library for photos and AI-generated images."""
 
 import os
@@ -1841,3 +1889,19 @@ def setup_gallery_routes() -> APIRouter:
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 1462:266
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 67:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 710:37
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

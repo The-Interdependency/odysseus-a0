@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 261:96
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 15:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 97:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: endpoint_resolver
+#   module_name: endpoint_resolver
+#   module_kind: hmmm
+#   summary: Unified endpoint resolution for all backend services.
+#   owner: hmmm
+#   public_surface: resolve_url, normalize_base, build_chat_url, build_models_url, build_headers, resolve_endpoint, resolve_endpoint_by_id, resolve_chat_fallback_candidates, resolve_utility_fallback_candidates, resolve_vision_fallback_candidates
+#   internal_surface: _first_chat_model, _endpoint_cached_models, _endpoint_hidden_models, _endpoint_enabled_models, _resolve_tailscale_host, _anthropic_api_root, _ollama_api_root, _resolve_fallback_candidates
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: endpoint_resolver_boundaries
+#   summary: Unified endpoint resolution for all backend services.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: endpoint_resolver
+#   summary: Unified endpoint resolution for all backend services.
+#   exposes: resolve_url, normalize_base, build_chat_url, build_models_url, build_headers, resolve_endpoint, resolve_endpoint_by_id, resolve_chat_fallback_candidates, resolve_utility_fallback_candidates, resolve_vision_fallback_candidates
+# === END CAPABILITIES ===
 # src/endpoint_resolver.py
 """Unified endpoint resolution for all backend services.
 
@@ -384,3 +432,19 @@ def _resolve_fallback_candidates(setting_key: str, owner: Optional[str] = None) 
         if resolved:
             out.append(resolved)
     return out
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 261:96
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 15:10
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 97:19
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

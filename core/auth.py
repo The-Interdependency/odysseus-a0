@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 404:116
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 151:36
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: auth
+#   module_name: auth
+#   module_kind: hmmm
+#   summary: Authentication module — multi-user password hashing, session tokens, config persistence.
+#   owner: hmmm
+#   public_surface: AuthManager
+#   internal_surface: _hash_password, _verify_password
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: auth_boundaries
+#   summary: Authentication module — multi-user password hashing, session tokens, config persistence.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: auth
+#   summary: Authentication module — multi-user password hashing, session tokens, config persistence.
+#   exposes: AuthManager
+# === END CAPABILITIES ===
 """
 Authentication module — multi-user password hashing, session tokens, config persistence.
 Config stored in data/auth.json. Uses bcrypt directly.
@@ -539,3 +587,19 @@ class AuthManager:
         if authenticated:
             result["privileges"] = self.get_privileges(username)
         return result
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 404:116
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 12:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 151:36
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

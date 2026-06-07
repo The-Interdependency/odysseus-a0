@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 195:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 58:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: cleanup_service
+#   module_name: cleanup_service
+#   module_kind: hmmm
+#   summary: hmmm
+#   owner: hmmm
+#   public_surface: CleanupConfig, archive_inactive_sessions, cleanup_old_sessions, get_cleanup_preview, cleanup_sessions
+#   internal_surface: _utcnow, _apply_owner_filter
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: cleanup_service_boundaries
+#   summary: hmmm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: cleanup_service
+#   summary: hmmm
+#   exposes: CleanupConfig, archive_inactive_sessions, cleanup_old_sessions, get_cleanup_preview, cleanup_sessions
+# === END CAPABILITIES ===
 # src/cleanup_service.py
 import logging
 from datetime import datetime, timedelta, timezone
@@ -291,3 +339,19 @@ async def cleanup_sessions(session_manager, owner: Optional[str] = None) -> Tupl
         logger.error(f"Delete operation failed: {e}")
 
     return archived_count, deleted_count, space_freed_mb
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 195:74
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 6:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 58:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 678:158
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 38:16
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 218:22
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: chat_helpers
+#   module_name: chat_helpers
+#   module_kind: route
+#   summary: Shared helpers for chat routes — context building, post-response tasks, auth resolution.
+#   owner: hmmm
+#   public_surface: PresetInfo, PreprocessedMessage, ChatContext, needs_auto_name, auto_name_session, try_fallback_endpoint, extract_preset, preprocess, add_user_message, fire_message_event, resolve_session_auth, build_chat_context, accumulate_token_usage, clean_thinking_for_save, save_assistant_response, run_post_response_tasks
+#   internal_surface: _enforce_chat_privileges, _session_url_matches_endpoint, _match_cached_model_id, _normalize_model_id_from_cache, _normalize_thinking, _extract_thinking_meta
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: chat_helpers_boundaries
+#   summary: Shared helpers for chat routes — context building, post-response tasks, auth resolution.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: chat_helpers
+#   summary: Shared helpers for chat routes — context building, post-response tasks, auth resolution.
+#   exposes: PresetInfo, PreprocessedMessage, ChatContext, needs_auto_name, auto_name_session, try_fallback_endpoint, extract_preset, preprocess, add_user_message, fire_message_event, resolve_session_auth, build_chat_context, accumulate_token_usage, clean_thinking_for_save, save_assistant_response, run_post_response_tasks
+# === END CAPABILITIES ===
 """Shared helpers for chat routes — context building, post-response tasks, auth resolution."""
 
 import asyncio
@@ -913,3 +961,19 @@ def run_post_response_tasks(
     # Auto-name
     if needs_auto_name(sess.name):
         asyncio.create_task(auto_name_session(session_manager, sess))
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 678:158
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 38:16
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 218:22
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 197:68
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: youtube_handler
+#   module_name: youtube_handler
+#   module_kind: hmmm
+#   summary: YouTube handling — transcript extraction, comment fetching (yt-dlp),
+#   owner: hmmm
+#   public_surface: init_youtube, is_youtube_url, extract_youtube_id, extract_transcript_async, format_transcript_for_context, fetch_youtube_comments, format_comments_for_context
+#   internal_surface: _find_ytdlp
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: youtube_handler_boundaries
+#   summary: YouTube handling — transcript extraction, comment fetching (yt-dlp),
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: youtube_handler
+#   summary: YouTube handling — transcript extraction, comment fetching (yt-dlp),
+#   exposes: init_youtube, is_youtube_url, extract_youtube_id, extract_transcript_async, format_transcript_for_context, fetch_youtube_comments, format_comments_for_context
+# === END CAPABILITIES ===
 """
 YouTube handling — transcript extraction, comment fetching (yt-dlp),
 and context formatting for LLM injection. Used by chat_handler.py.
@@ -276,3 +324,19 @@ def format_comments_for_context(comments_data: Dict[str, Any], url: str) -> str:
 
     ctx += "[END COMMENTS]\n"
     return ctx
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 197:68
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:7
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 56:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

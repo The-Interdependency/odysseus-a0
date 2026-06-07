@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 875:41
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:43
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 356:74
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: pr_blocker_audit
+#   module_name: pr_blocker_audit
+#   module_kind: hmmm
+#   summary: Read-only pull request overlap audit helper.
+#   owner: hmmm
+#   public_surface: PullRequest, ScoredPullRequest, ProgressReporter, load_json_file, fetch_live_prs, normalize_prs, missing_file_metadata_count, missing_metadata_warning, normalize_pr, classify_areas, is_docs_tooling_only, is_docs_tooling_path, title_strongly_indicates_docs_tooling, title_has_keyword, hot_files, overlap_clusters, score_prs, score_pr, direct_auth_token_signal, days_since, reference_time, parse_datetime, duplicate_candidates, words, title_keywords, locked_areas, safer_areas, build_structured_report, render_json, render_markdown, render_terminal, colorize, priority_color, hot_count_color, merge_state_color, should_use_color, should_show_progress, enable_windows_vt_mode, shorten_text, positive_int, write_output, build_parser, main
+#   internal_surface: _limit_payload, _fill_missing_live_files, _fetch_live_pr_files, _run_gh_json, _extract_files, _extract_author, _safe_int, _looks_similar, _groups_from_matches, _locked_area_priority, _locked_area_why, _summarize_files, _priority_rank, _terminal_hot_rows, _terminal_duplicate_rows, _cluster_summary, _overlap_driver_summary, _risk_summary, _target_summary, _locked_rows, _hot_rows, _review_rows, _duplicate_rows, _table, _escape_cell, _format_pr_numbers
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: pr_blocker_audit_boundaries
+#   summary: Read-only pull request overlap audit helper.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: pr_blocker_audit
+#   summary: Read-only pull request overlap audit helper.
+#   exposes: PullRequest, ScoredPullRequest, ProgressReporter, load_json_file, fetch_live_prs, normalize_prs, missing_file_metadata_count, missing_metadata_warning, normalize_pr, classify_areas, is_docs_tooling_only, is_docs_tooling_path, title_strongly_indicates_docs_tooling, title_has_keyword, hot_files, overlap_clusters, score_prs, score_pr, direct_auth_token_signal, days_since, reference_time, parse_datetime, duplicate_candidates, words, title_keywords, locked_areas, safer_areas, build_structured_report, render_json, render_markdown, render_terminal, colorize, priority_color, hot_count_color, merge_state_color, should_use_color, should_show_progress, enable_windows_vt_mode, shorten_text, positive_int, write_output, build_parser, main
+# === END CAPABILITIES ===
 """Read-only pull request overlap audit helper.
 
 This script intentionally does not import the Odysseus application package.
@@ -1049,3 +1097,19 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 875:41
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 13:43
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 356:74
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

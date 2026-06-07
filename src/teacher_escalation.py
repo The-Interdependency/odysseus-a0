@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 465:153
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 19:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 101:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: teacher_escalation
+#   module_name: teacher_escalation
+#   module_kind: hmmm
+#   summary: Teacher-escalation loop for self-hosted models in agent mode.
+#   owner: hmmm
+#   public_surface: is_self_hosted, evaluate_turn_regex, escalate_and_learn, maybe_escalate, run_teacher_inline
+#   internal_surface: _call_teacher, _extract_skill_json, _format_trace
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: teacher_escalation_boundaries
+#   summary: Teacher-escalation loop for self-hosted models in agent mode.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: teacher_escalation
+#   summary: Teacher-escalation loop for self-hosted models in agent mode.
+#   exposes: is_self_hosted, evaluate_turn_regex, escalate_and_learn, maybe_escalate, run_teacher_inline
+# === END CAPABILITIES ===
 """Teacher-escalation loop for self-hosted models in agent mode.
 
 When the student (self-hosted) model finishes a turn, evaluate whether
@@ -669,3 +717,19 @@ async def run_teacher_inline(
                 "reason": str(e),
             }) + '\n\n'
         )
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 465:153
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 19:5
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 101:8
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

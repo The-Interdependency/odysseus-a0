@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 106:62
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: bg_monitor
+#   module_name: bg_monitor
+#   module_kind: hmmm
+#   summary: Always-on monitor that auto-continues the agent when a background job
+#   owner: hmmm
+#   public_surface: start_bg_monitor
+#   internal_surface: _drain_agent, _run_followup, _loop
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: bg_monitor_boundaries
+#   summary: Always-on monitor that auto-continues the agent when a background job
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: bg_monitor
+#   summary: Always-on monitor that auto-continues the agent when a background job
+#   exposes: start_bg_monitor
+# === END CAPABILITIES ===
 """Always-on monitor that auto-continues the agent when a background job
 (see src/bg_jobs.py) finishes.
 
@@ -153,3 +201,19 @@ def start_bg_monitor():
     _monitor_task = asyncio.create_task(_loop())
     logger.info("Background-job monitor started (poll %ds)", POLL_INTERVAL_S)
     return _monitor_task
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 106:62
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 9:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 39:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

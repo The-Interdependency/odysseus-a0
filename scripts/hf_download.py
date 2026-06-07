@@ -1,4 +1,52 @@
 #!/usr/bin/env python3
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 123:51
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:18
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: hf_download
+#   module_name: hf_download
+#   module_kind: hmmm
+#   summary: Download HuggingFace models with clean pipe-friendly progress output.
+#   owner: hmmm
+#   public_surface: PipeTqdm, main
+#   internal_surface: _patch_tqdm
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: hf_download_boundaries
+#   summary: Download HuggingFace models with clean pipe-friendly progress output.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: hf_download
+#   summary: Download HuggingFace models with clean pipe-friendly progress output.
+#   exposes: PipeTqdm, main
+# === END CAPABILITIES ===
 """Download HuggingFace models with clean pipe-friendly progress output.
 
 Usage:
@@ -180,3 +228,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 123:51
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 8:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 33:18
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

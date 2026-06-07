@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 13:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:0
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 0:0
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: goal_based_extractor
+#   module_name: goal_based_extractor
+#   module_kind: hmmm
+#   summary: Goal-based content extraction prompt inspired by Alibaba Tongyi DeepResearch.
+#   owner: hmmm
+#   public_surface: none
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: goal_based_extractor_boundaries
+#   summary: Goal-based content extraction prompt inspired by Alibaba Tongyi DeepResearch.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: goal_based_extractor
+#   summary: Goal-based content extraction prompt inspired by Alibaba Tongyi DeepResearch.
+#   exposes: none
+# === END CAPABILITIES ===
 # src/goal_based_extractor.py
 """
 Goal-based content extraction prompt inspired by Alibaba Tongyi DeepResearch.
@@ -25,3 +73,19 @@ Example output:
     "summary": "Concise summary of how this information answers the goal"
 }}
 """
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 13:40
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 0:0
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 0:0
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

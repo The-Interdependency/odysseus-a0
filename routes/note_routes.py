@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 632:174
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 37:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 231:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: note_routes
+#   module_name: note_routes
+#   module_kind: route
+#   summary: Google Keep-style notes / checklists API.
+#   owner: hmmm
+#   public_surface: NoteCreate, NoteUpdate, dispatch_reminder, setup_note_routes
+#   internal_surface: _note_to_dict
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: note_routes_boundaries
+#   summary: Google Keep-style notes / checklists API.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: note_routes
+#   summary: Google Keep-style notes / checklists API.
+#   exposes: NoteCreate, NoteUpdate, dispatch_reminder, setup_note_routes
+# === END CAPABILITIES ===
 # routes/note_routes.py
 """Google Keep-style notes / checklists API."""
 
@@ -822,3 +870,19 @@ def setup_note_routes(task_scheduler=None):
             db.close()
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 632:174
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 37:4
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 231:16
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

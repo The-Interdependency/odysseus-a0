@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 264:108
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 76:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: model_context
+#   module_name: model_context
+#   module_kind: hmmm
+#   summary: model_context.py
+#   owner: hmmm
+#   public_surface: get_context_length, estimate_tokens
+#   internal_surface: _normalize_base_for_compare, _configured_endpoint_kind, _is_local_endpoint, _lookup_known, _query_context_length
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: model_context_boundaries
+#   summary: model_context.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: model_context
+#   summary: model_context.py
+#   exposes: get_context_length, estimate_tokens
+# === END CAPABILITIES ===
 """
 model_context.py
 
@@ -390,3 +438,19 @@ def estimate_tokens(messages: List[Dict]) -> int:
                 total += 4  # per tool-call overhead (id, type, wrapper)
                 total += int((len(str(name)) + len(args)) * 0.3)
     return total
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 264:108
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 7:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 76:7
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 32:42
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 12:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: rate_limiter
+#   module_name: rate_limiter
+#   module_kind: hmmm
+#   summary: Generic in-memory rate limiter — sliding window, keyed by IP.
+#   owner: hmmm
+#   public_surface: RateLimiter
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: rate_limiter_boundaries
+#   summary: Generic in-memory rate limiter — sliding window, keyed by IP.
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: rate_limiter
+#   summary: Generic in-memory rate limiter — sliding window, keyed by IP.
+#   exposes: RateLimiter
+# === END CAPABILITIES ===
 # src/rate_limiter.py
 """Generic in-memory rate limiter — sliding window, keyed by IP."""
 
@@ -47,3 +95,19 @@ class RateLimiter:
         stale = [k for k, v in self._log.items() if not v or v[-1] <= cutoff]
         for k in stale:
             del self._log[k]
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 32:42
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 3:1
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 12:4
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

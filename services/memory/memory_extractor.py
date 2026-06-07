@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 407:123
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 154:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: memory_extractor
+#   module_name: memory_extractor
+#   module_kind: service
+#   summary: memory_extractor.py
+#   owner: hmmm
+#   public_surface: extract_and_store, audit_memories
+#   internal_surface: _tidy_state_path, _fingerprint_entries, _memory_dicts, _load_tidy_state, _save_tidy_state, _message_text, _message_role, _clean_memory_value, _fallback_memory_candidates, _is_text_duplicate
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: memory_extractor_boundaries
+#   summary: memory_extractor.py
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: memory_extractor
+#   summary: memory_extractor.py
+#   exposes: extract_and_store, audit_memories
+# === END CAPABILITIES ===
 """
 memory_extractor.py
 
@@ -586,3 +634,19 @@ async def audit_memories(
     except Exception as e:
         logger.error(f"Memory audit failed: {e}")
         return {"error": str(e)}
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 407:123
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 10:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 154:13
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===

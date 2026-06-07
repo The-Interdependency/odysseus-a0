@@ -1,3 +1,51 @@
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 66:41
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
+# === MODULE_BUILD ===
+# id: tts_routes
+#   module_name: tts_routes
+#   module_kind: route
+#   summary: TTS API routes — multi-provider (local Kokoro, API endpoint, browser).
+#   owner: hmmm
+#   public_surface: TTSRequest, setup_tts_routes
+#   internal_surface: none
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   tests: hmmm
+#   rollout: hmmm
+#   rollback: hmmm
+# === END MODULE_BUILD ===
+# === BOUNDARIES ===
+# id: tts_routes_boundaries
+#   summary: TTS API routes — multi-provider (local Kokoro, API endpoint, browser).
+#   auth_boundary: hmmm
+#   storage_boundary: hmmm
+#   network_boundary: hmmm
+#   user_data_boundary: hmmm
+#   admin_only: hmmm
+#   owner: hmmm
+# === END BOUNDARIES ===
+# === CAPABILITIES ===
+# id: tts_routes
+#   summary: TTS API routes — multi-provider (local Kokoro, API endpoint, browser).
+#   exposes: TTSRequest, setup_tts_routes
+# === END CAPABILITIES ===
 # routes/tts_routes.py
 """
 TTS API routes — multi-provider (local Kokoro, API endpoint, browser).
@@ -85,3 +133,19 @@ def setup_tts_routes(tts_service):
             raise HTTPException(status_code=500, detail=str(e))
 
     return router
+# === RATIOS ===
+# id: loc_comments
+#   summary: lines of code to lines commented
+#   value: 66:41
+#   basis: ratios_runner.compute_loc_comments
+#
+# id: imports_exports
+#   summary: import statements to public exports
+#   value: 4:2
+#   basis: ratios_runner.compute_imports_exports
+#
+# id: calls_definitions
+#   summary: call sites to definitions
+#   value: 21:5
+#   basis: ratios_runner.compute_calls_definitions
+# === END RATIOS ===
